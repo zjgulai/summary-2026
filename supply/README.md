@@ -39,10 +39,16 @@
 | S-14 | 知识库 L1–L4 分层与 GraphRAG 运营 SOP（飞书业务侧） | 飞书 KB 建设 SOP v1.0（2026-09-12） |
 | S-15 | 三平台数据接入签认闭环与八态台账（飞书业务侧） | 飞书 AD-Growth v6.1.0（2026-12-24） |
 | S-16 | ANB 九表项目生命周期方法（飞书业务侧） | 飞书 ANB 方法文档（2026-10-28） |
+| S-17 | DSH 插件获取闭环（P0–P7＋六决策点） | ~/.claude/skills/dsh-plugin-acquire（W7） |
+| S-18 | AI组织变革八 Playbook（PB-001..008） | ~/.claude/skills/pb-001..008（W7） |
 
 ## 飞书业务侧供给（W6 追加）
 
 S-13..S-16 萃取自飞书租户（momcozy-in.feishu.cn）本人 owner 文档精读，**全部 SPEC-ONLY**（文档级证据，本机无代码门禁，不按 IMPL 口径标定）。发现盘点：owner 维度 7 页 123 对象闭合，12 项敏感（凭据/个人数据/组织架构/未命名占位）排除，111 项入 `ledger/feishu-inventory.csv`；波次台账与不建卡判定见 `ledger/w6-feishu-supplement.md`。业务绝对值、客户数据、凭据一律不入公开仓，只萃取方法论与状态机契约。
+
+## 本机技能库缺口供给（W7 追加）
+
+S-17/S-18 萃取自 `~/.claude/skills/` 541 项缺口盘点（`ledger/claude-skills-inventory.csv`）：123 项与 209 项盘点字节级相同（部署镜像）、18 对版本漂移已登记（company-research 漂移→S-02 注记）；其余 532 项第三方/未证实 C 级仅台账，正文不搬。S-17/S-18 均 IMPL-PART（技能实物在役，无自动化门禁测试）。波次台账见 `ledger/w7-claude-skills-inventory.md`。
 
 ## 使用边界
 

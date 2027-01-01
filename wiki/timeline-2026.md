@@ -13,6 +13,7 @@
 | 2026-08-17 | pr-agent 口径注册表 v1.0（D1–D12）；采集实测（Jina 15/15） | decision_registry；collection manual |
 | 2026-09-02 | 采集能力手册 v1.1（三级降级链+站点路由） | pr-agent kb |
 | 2026-09-07/11 | ADR-0023 两仓两库拆分 → ADR-0041 深度解耦（越界写归零，102 行 vicky_ 前缀实测） | pr-agent kb/pr/adr |
+| 2026-09-16 | 《AI组织变革》八 playbook 技能化（pb-001..008，手册逐字）；dsh-plugin-acquire materialization（DSH SOP 08-29 提示词→技能；W7 萃取→S-17/S-18） | ~/.claude/skills/pb-001..008, dsh-plugin-acquire |
 | 2026-09-18 | **DSH Desktop 2.0.5 启动崩溃事故**：5 条重复 loader entry，User Patch 历史遗留；方案 A 修复+备份 | Desktop 事故复盘 |
 | 2026-09-21/22 | SI 爆品洞察日报方案→定版（ADR-0075；07:00/08:30/12:00 调度；24vs25 快照时刻口径发现） | SI docs |
 | 2026-09-23 | **裸模型 vs 知识库评测**（9 案单变量对照，560 条留痕核实模型身份；暴露 KB 缺陷 11 项）；kb/enhance_ai 方法原子研究包创建 | Desktop html；kb/enhance_ai |
@@ -60,4 +61,4 @@
 
 ## 2027-01-01：本萃取任务
 
-W0 基座→W1 盘点（17,610 候选/209 技能）→W2 四批 42 能力卡+11 供给卡→W3 Wiki→W4 治理收口与 push→W5 代码级深潜（33 卡逐一锚定 file:line+测试实物，26 确认/7 降级，新增 L-043，终分布 27/10/3/3）→W6 飞书侧补充（123 对象盘点/5 份精读/新增 S-13..S-16 四张 SPEC-ONLY 供给卡）。台账见 ledger/。
+W0 基座→W1 盘点（17,610 候选/209 技能）→W2 四批 42 能力卡+11 供给卡→W3 Wiki→W4 治理收口与 push→W5 代码级深潜（33 卡逐一锚定 file:line+测试实物，26 确认/7 降级，新增 L-043，终分布 27/10/3/3）→W6 飞书侧补充（123 对象盘点/5 份精读/新增 S-13..S-16 四张 SPEC-ONLY 供给卡）→W7 技能库缺口盘点（541 项/123 镜像去重/18 漂移对/新增 S-17..S-18 两张 IMPL-PART 供给卡）。台账见 ledger/。

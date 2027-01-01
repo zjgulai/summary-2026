@@ -1,6 +1,6 @@
 # INDEX｜全站索引
 
-> 原子能力卡 43 张 · 供给卡 15 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
+> 原子能力卡 43 张 · 供给卡 17 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
 
 ## 原子能力卡（domains/）
 
@@ -69,6 +69,8 @@
 | S-14 | 知识库 L1–L4 分层与 GraphRAG 运营 SOP（飞书业务侧） | D06 | SPEC-ONLY | [supply/S-14-知识库分层与GraphRAG运营SOP.md](supply/S-14-知识库分层与GraphRAG运营SOP.md) |
 | S-15 | 三平台数据接入签认闭环与八态台账（飞书业务侧） | D02 | SPEC-ONLY | [supply/S-15-数据接入签认闭环与八态台账.md](supply/S-15-数据接入签认闭环与八态台账.md) |
 | S-16 | ANB 九表项目生命周期方法（飞书业务侧） | D03 | SPEC-ONLY | [supply/S-16-ANB九表项目生命周期方法.md](supply/S-16-ANB九表项目生命周期方法.md) |
+| S-17 | DSH 插件获取闭环（P0–P7＋六决策点＋崩溃级阻断） | D10 | IMPL-PART | [supply/S-17-DSH插件获取闭环.md](supply/S-17-DSH插件获取闭环.md) |
+| S-18 | AI组织变革八 Playbook（PB-001..008／FLOW-01..08／Emergency Guard） | D05 | IMPL-PART | [supply/S-18-AI组织变革八Playbook.md](supply/S-18-AI组织变革八Playbook.md) |
 
 ## 域综述与 Wiki
 

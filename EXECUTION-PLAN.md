@@ -152,3 +152,22 @@
 - **验收门通过**：build_index 重建（43 能力卡+15 供给卡）；validate PASS（81 md / 58 卡 ID 唯一 / 零死链零敏感零禁入文件）。
 - **台账**：`ledger/w6-feishu-supplement.md`（发现方法/排除登记/精读覆盖/建卡判定/镜像互引/校准修复/W7 线索/复算命令）。
 - 提交：W6 收口 commit，push origin main。
+
+---
+
+## 七、Wave 7｜~/.claude/skills 缺口盘点（2027-01-01 追加）
+
+> 起因：W6 发现 `~/.claude/skills/` 541 项不在 W1 的 209 项技能盘点覆盖内（隐藏目录缺口）。用户批准三线并行（①W7 盘点 ②飞书续读 ③备份对账）。
+
+- **W7a 盘点**：`scripts/build_claude_skills_inventory.py` 只读扫描 541 目录（全含 SKILL.md、mtime 全 2026）；来源聚类 biz-pack-CN 327/en-other 158/cn-other 49/tool-3rd 7；sha256 去重：内部零重复、**123 项与 209 项字节级相同（部署镜像）**、18 对同名不同哈希版本漂移。
+- **W7b 来源查证**：插件市场仅装 nowledge-mem@nowledge-community v0.7.46；541 项为直接放置非市场安装；cbec- 前缀 README 13 份（MIT 无署名）；biz-pack 326 项为跨境电商全链路技能矩阵（技能间互相路由），作者归属未证实→默认 C 级。
+- **W7c 萃取**：**S-17 dsh-plugin-acquire**（D10，IMPL-PART；DSH SOP 提示词 materialization 闭环＋崩溃级阻断/静默回滚复查/遥测预写三条实测教训）＋ **S-18 AI组织变革八 Playbook**（D05，IMPL-PART；pb-001..008 全文精读，PB-007 Emergency Guard 组织契约）。其余 532 项 C 级仅台账；company-research 漂移→S-02 注记；anb-reusable 仍未找到（维持未核验）。
+- **W7d 收口**：README/supply 目录/时间线更新、INDEX 重建、validate、commit push。
+- 台账：`ledger/w7-claude-skills-inventory.md`＋`ledger/claude-skills-inventory.csv`（541 行）。
+
+### Wave 7 完成记录（2027-01-01）
+
+- **W7a–W7d 全部完成**：541 项盘点闭合；123 镜像去重/18 漂移对登记；新增 S-17/S-18（IMPL-PART）；532 项 C 级仅台账；S-02 漂移注记；anb-reusable 维持未核验。
+- **验收门通过**：INDEX 重建（43 能力卡+17 供给卡）；validate PASS（84 md / 60 卡 ID 唯一 / 零死链零敏感零禁入）。
+- 提交：W7 收口 commit，push origin main。
+- 并行线：W8 飞书续读（Echo PRD/分层规格、Vicky 能力图谱 v1.5、AD-KB 裁决台）进行中；备份 P1 97%（xfr#8101/15896，ETA ~3h）。

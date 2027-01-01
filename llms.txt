@@ -70,6 +70,8 @@
 - [S-14 知识库 L1–L4 分层与 GraphRAG 运营 SOP（飞书业务侧）](supply/S-14-知识库分层与GraphRAG运营SOP.md): SPEC-ONLY
 - [S-15 三平台数据接入签认闭环与八态台账（飞书业务侧）](supply/S-15-数据接入签认闭环与八态台账.md): SPEC-ONLY
 - [S-16 ANB 九表项目生命周期方法（飞书业务侧）](supply/S-16-ANB九表项目生命周期方法.md): SPEC-ONLY
+- [S-17 DSH 插件获取闭环（P0–P7＋六决策点＋崩溃级阻断）](supply/S-17-DSH插件获取闭环.md): IMPL-PART
+- [S-18 AI组织变革八 Playbook（PB-001..008／FLOW-01..08／Emergency Guard）](supply/S-18-AI组织变革八Playbook.md): IMPL-PART
 
 ## 域综述
 - [D01](domains/D01/README.md)
