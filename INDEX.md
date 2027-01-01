@@ -1,6 +1,6 @@
 # INDEX｜全站索引
 
-> 原子能力卡 43 张 · 供给卡 11 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
+> 原子能力卡 43 张 · 供给卡 15 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
 
 ## 原子能力卡（domains/）
 
@@ -65,6 +65,10 @@
 | S-10 | 个人公开信息 OSINT 审计（授权与置信度闭环） | D07 独立复核 / D06 证据分级 | IMPL-GATE | [supply/S-10-OSINT审计工作流.md](supply/S-10-OSINT审计工作流.md) |
 | S-11 | any2skills Agent 工程六技能（引用卡） | D05/D08/D10/D07 | IMPL-GATE | [supply/S-11-Agent工程六技能.md](supply/S-11-Agent工程六技能.md) |
 | S-12 | SI 视频分析十技能（引用卡） | D04/D06/D07/D09/D10 | IMPL-GATE | [supply/S-12-SI视频分析十技能.md](supply/S-12-SI视频分析十技能.md) |
+| S-13 | 轻量级本体＝统一规则账本＋三态校验门禁（飞书业务侧） | D06 | SPEC-ONLY | [supply/S-13-轻量级本体规则账本与三态门禁.md](supply/S-13-轻量级本体规则账本与三态门禁.md) |
+| S-14 | 知识库 L1–L4 分层与 GraphRAG 运营 SOP（飞书业务侧） | D06 | SPEC-ONLY | [supply/S-14-知识库分层与GraphRAG运营SOP.md](supply/S-14-知识库分层与GraphRAG运营SOP.md) |
+| S-15 | 三平台数据接入签认闭环与八态台账（飞书业务侧） | D02 | SPEC-ONLY | [supply/S-15-数据接入签认闭环与八态台账.md](supply/S-15-数据接入签认闭环与八态台账.md) |
+| S-16 | ANB 九表项目生命周期方法（飞书业务侧） | D03 | SPEC-ONLY | [supply/S-16-ANB九表项目生命周期方法.md](supply/S-16-ANB九表项目生命周期方法.md) |
 
 ## 域综述与 Wiki
 

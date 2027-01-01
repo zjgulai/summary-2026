@@ -66,6 +66,10 @@
 - [S-10 个人公开信息 OSINT 审计（授权与置信度闭环）](supply/S-10-OSINT审计工作流.md): IMPL-GATE
 - [S-11 any2skills Agent 工程六技能（引用卡）](supply/S-11-Agent工程六技能.md): IMPL-GATE
 - [S-12 SI 视频分析十技能（引用卡）](supply/S-12-SI视频分析十技能.md): IMPL-GATE
+- [S-13 轻量级本体＝统一规则账本＋三态校验门禁（飞书业务侧）](supply/S-13-轻量级本体规则账本与三态门禁.md): SPEC-ONLY
+- [S-14 知识库 L1–L4 分层与 GraphRAG 运营 SOP（飞书业务侧）](supply/S-14-知识库分层与GraphRAG运营SOP.md): SPEC-ONLY
+- [S-15 三平台数据接入签认闭环与八态台账（飞书业务侧）](supply/S-15-数据接入签认闭环与八态台账.md): SPEC-ONLY
+- [S-16 ANB 九表项目生命周期方法（飞书业务侧）](supply/S-16-ANB九表项目生命周期方法.md): SPEC-ONLY
 
 ## 域综述
 - [D01](domains/D01/README.md)
