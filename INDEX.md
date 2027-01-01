@@ -1,6 +1,6 @@
 # INDEX｜全站索引
 
-> 原子能力卡 55 张 · 供给卡 24 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
+> 原子能力卡 57 张 · 供给卡 24 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
 
 ## 原子能力卡（domains/）
 
@@ -48,12 +48,14 @@
 | L-033 | Agent 工具接口设计（可选、透明、可分页） | D08 | IMPL-GATE | [domains/D08/L-033-Agent工具接口设计.md](domains/D08/L-033-Agent工具接口设计.md) |
 | L-039 | 多群推送双闸门与分级套餐 | D08 | IMPL-GATE | [domains/D08/L-039-多群推送双闸门.md](domains/D08/L-039-多群推送双闸门.md) |
 | L-043 | 反射预检三路分流（毫秒级成本分级护栏） | D08 | IMPL-GATE | [domains/D08/L-043-反射预检三路分流.md](domains/D08/L-043-反射预检三路分流.md) |
+| L-057 | 长连接网关的未知事件处置：正常确认不回 500，遥测异常不得改写应答 | D08 | IMPL-GATE | [domains/D08/L-057-未知事件正常确认与遥测不改应答.md](domains/D08/L-057-未知事件正常确认与遥测不改应答.md) |
 | L-008 | 裸模型 vs 知识库评测对照范式（单变量对比） | D09 | IMPL-PART | [domains/D09/L-008-裸模型vs知识库评测范式.md](domains/D09/L-008-裸模型vs知识库评测范式.md) |
 | L-011 | 数据新鲜度 parity 审计与指针诚实化 | D09 | IMPL-GATE | [domains/D09/L-011-数据新鲜度parity审计.md](domains/D09/L-011-数据新鲜度parity审计.md) |
 | L-018 | 同标签匹配对照归因（双冻结闸门） | D09 | IMPL-PART | [domains/D09/L-018-匹配对照归因.md](domains/D09/L-018-匹配对照归因.md) |
 | L-025 | 外部动作四态回执（produced ≠ delivered） | D09 | IMPL-GATE | [domains/D09/L-025-外部动作四态回执.md](domains/D09/L-025-外部动作四态回执.md) |
 | L-053 | 结论卡可证伪门禁：主张必含数字且无形容词、决策含义必须是动作 | D09 | IMPL-GATE | [domains/D09/L-053-结论卡可证伪门禁.md](domains/D09/L-053-结论卡可证伪门禁.md) |
 | L-055 | 每日复盘的三同对照与未测纪律：部分日不比趋势、缺源写未测、零增量不等于无失败 | D09 | IMPL-GATE | [domains/D09/L-055-每日复盘三同对照与未测纪律.md](domains/D09/L-055-每日复盘三同对照与未测纪律.md) |
+| L-056 | 装饰性动作的回执纪律：不上报成功、失败显式、绝不阻断主结论 | D09 | IMPL-GATE | [domains/D09/L-056-装饰性动作失败显式且不阻断.md](domains/D09/L-056-装饰性动作失败显式且不阻断.md) |
 | L-034 | 运行时上下文治理（状态栏、压缩与缓存前缀保全） | D10 | IMPL-GATE | [domains/D10/L-034-上下文治理与缓存保全.md](domains/D10/L-034-上下文治理与缓存保全.md) |
 | L-036 | DSH 桌面启动崩溃事故复盘（重复 loader entry） | D10 | IMPL-GATE | [domains/D10/L-036-DSH启动崩溃复盘.md](domains/D10/L-036-DSH启动崩溃复盘.md) |
 | L-037 | 部署前后只读一致性预检（镜像即本地、前后端同代） | D10 | IMPL-GATE | [domains/D10/L-037-部署一致性预检.md](domains/D10/L-037-部署一致性预检.md) |

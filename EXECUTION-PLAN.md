@@ -292,3 +292,9 @@
 - 新增 5 张域卡全部 IMPL-GATE，均有本机实跑实物；2 项自研方法论技能因无代码不建卡，只登记。
 - 仍挂起：W17 台账「未及精读」项（图片标注 VLM 链、飞书卡片帧、FastGPT 多租户隔离证据、Desktop/workflows 三条工作流）；Mac-mini-bound 项不变；备份线仍绑定 Mac mini。
 - 本机网络约束：HTTPS git 中断，fetch/push 走 SSH；无 gh。
+
+### Wave 19｜挂起候选收口（MacBook Air）
+
+- 4 类「未及精读」候选逐一精读到代码级：建卡 L-056 装饰性动作回执纪律（D09）、L-057 未知事件正常确认（D08），均 IMPL-GATE 且本机实跑通过；FastGPT 部署校验脚本增补到 L-037；FastGPT 隔离研究与视频工作流规范按纪律只登记。
+- 仓库终态：57 域卡（IMPL-GATE 35／IMPL-PART 16／SPEC-ONLY 3／DESIGN 3）＋24 供给卡。台账：`ledger/w19-air-pending-closeout.md`。
+- 剩余：飞书未读节（W20 候选）、Nowledge 线程主题式蒸馏。
