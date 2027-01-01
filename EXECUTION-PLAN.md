@@ -171,3 +171,23 @@
 - **验收门通过**：INDEX 重建（43 能力卡+17 供给卡）；validate PASS（84 md / 60 卡 ID 唯一 / 零死链零敏感零禁入）。
 - 提交：W7 收口 commit，push origin main。
 - 并行线：W8 飞书续读（Echo PRD/分层规格、Vicky 能力图谱 v1.5、AD-KB 裁决台）进行中；备份 P1 97%（xfr#8101/15896，ETA ~3h）。
+
+---
+
+## 八、Wave 8｜飞书重点文档续读（2027-01-01 追加）
+
+> 起因：用户批准三线之②。目标：Echo PRD＋分层规格（11-27 修订对）、Vicky 能力图谱 v1.5、AD-KB 冲突口径裁决台 BITABLE。继承十域框架、宁缺毋滥、证据态从严、代码级下钻（用户深度要求）。
+
+- **W8a 精读**：Echo PRD 全目录＋§1.2 双轨形态／§6 K1–K10＋场景八条／§7 边界八条；分层规格全目录＋§0 六层与四级证据口径／§7 数据合同四件／§8 门禁六道／§9 未闭合项；Vicky 图谱四节（四级成熟度／五类人工确认／不稳定清单／A4 评测口径）；AD-KB 单表「冲突清单」5 条全读（C19–C23，九字段）。
+- **W8b 代码级下钻**：门禁脚本实物 3/4（verify_daily_run.py 在 scripts/ 未找到→漂移登记）；合同锚点 reddit_voc_current_release_v2→audit_insights_dist.py:1671、entity_resolution→validate_reddit_site_snapshot.py:1555/1568/1596/2514＋run_daily_t1_pipeline.py:595（ProductEntityResolver）、reason_code→4 文件；eval_history.json（533KB、20 轮）09-28 轮 n=75/total=0.66/十二类逐项精确一致复验 PASS；W5「run_type/collection_methods 无同名命中」漂移解决（现行数据合同四件不含该两字段，漂移登记维持）。
+- **W8c 萃取**：**S-19 Echo 双轨 PRD 与六层规格验收契约**（D01/D07/D09，IMPL-PART——合同部分代码锚定＋门禁实物 3/4；K1 未闭合/data_as_of 停 11-10 诚实标注，不标 GATE）；**S-20 Vicky 四级成熟度与人工责任契约**（D05/D09，SPEC-ONLY——治理契约文档级，评测数据复验 PASS 是数据锚点非实现门禁）；S-13 增补 AD-KB 裁决台节（九字段＋C19–C23「维持双口径并列＋限定词」机制，绝对阈值/金额不入公开仓）。W6 图谱类「仅登记」判定修正：v1.5 含独有治理契约升级建卡，其余图谱仍仅登记。ANB 交叉验证：Echo PRD dem-01..08 编号＝S-16 方法论实际应用证据。
+- **W8d 收口**：supply 目录＋S-19/S-20 行与 W8 节；根 README 供给卡 17→19、证据态行供给层另计 SPEC-ONLY 5/IMPL-PART 14；时间线 Vicky v1.5 行＋Echo 行→S-19 注记＋W0→W8 总结段；INDEX/llms.txt 重建；validate 终扫；commit push。
+- 台账：`ledger/w8-feishu-deepread.md`。
+- **③ 备份对账（并行）**：P1 登记时点 98%（xfr#10280/15896，速率 10–44KiB/s 波动）；全量完成标记 `ALL JOBS DONE`；完成后 `rclone size gdrive:lute-backup-2026` 对账＋汇报；本波收口时未完成则设自动检查任务。
+
+### Wave 8 完成记录（2027-01-01）
+
+- **W8a–W8d 全部完成**：四目标精读闭合；代码级下钻（门禁 3/4＋合同锚点 3 组＋eval 复验 PASS）；新增 S-19/S-20 两卡＋S-13 裁决台增补；W5 Echo Run 契约漂移解决；W6 图谱类判定修正。
+- **验收门通过**：INDEX 重建（43 能力卡+19 供给卡）；validate PASS（87 md / 62 卡 ID 唯一 / 零死链零敏感零禁入）。
+- 提交：W8 收口 commit，push origin main。
+- 并行线：备份 P1 98% 尾部在传（速率波动），P2–P7 待串行；③对账收口待全量完成（自动检查任务/断点）。

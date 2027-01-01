@@ -41,6 +41,8 @@
 | S-16 | ANB 九表项目生命周期方法（飞书业务侧） | 飞书 ANB 方法文档（2026-10-28） |
 | S-17 | DSH 插件获取闭环（P0–P7＋六决策点） | ~/.claude/skills/dsh-plugin-acquire（W7） |
 | S-18 | AI组织变革八 Playbook（PB-001..008） | ~/.claude/skills/pb-001..008（W7） |
+| S-19 | Echo双轨PRD与六层规格验收契约（K1–K10/数据合同/门禁） | 飞书PRD＋分层规格（2026-11-27）＋Echo代码锚点（W8） |
+| S-20 | Vicky四级成熟度与人工责任契约（v1.5） | 飞书图谱四节＋eval_history数据复验（W8） |
 
 ## 飞书业务侧供给（W6 追加）
 
@@ -49,6 +51,10 @@ S-13..S-16 萃取自飞书租户（momcozy-in.feishu.cn）本人 owner 文档精
 ## 本机技能库缺口供给（W7 追加）
 
 S-17/S-18 萃取自 `~/.claude/skills/` 541 项缺口盘点（`ledger/claude-skills-inventory.csv`）：123 项与 209 项盘点字节级相同（部署镜像）、18 对版本漂移已登记（company-research 漂移→S-02 注记）；其余 532 项第三方/未证实 C 级仅台账，正文不搬。S-17/S-18 均 IMPL-PART（技能实物在役，无自动化门禁测试）。波次台账见 `ledger/w7-claude-skills-inventory.md`。
+
+## 飞书重点文档续读供给（W8 追加）
+
+S-19/S-20 萃取自飞书重点文档续读（Echo PRD＋分层规格 11-27 修订对、Vicky 能力图谱 v1.5 四节、AD-KB 冲突口径裁决台 BITABLE 5 条全读）。**S-19 IMPL-PART**：数据合同代码锚点（audit_insights_dist.py:1671 等）＋门禁脚本实物 3/4（verify_daily_run.py 缺失漂移登记）；K1 无人值守未闭合（data_as_of 停 11-10）诚实标注，规格断言超出生产现态不标 GATE。**S-20 SPEC-ONLY**：治理契约为手册文档级；eval_history.json 09-28 轮 75 题 0.66 十二类逐项复验 PASS 是数据锚点非实现门禁。S-13 增补 AD-KB 裁决台节（九字段＋C19–C23「维持双口径并列＋限定词」机制，绝对值不入仓）。W6 图谱类「仅登记」判定修正：v1.5 含独有治理契约升级建卡，其余图谱仍仅登记。W5「Echo Run 契约 run_type/collection_methods 无命中」漂移解决：现行数据合同四件不含该两字段。波次台账见 `ledger/w8-feishu-deepread.md`。
 
 ## 使用边界
 

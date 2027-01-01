@@ -1,6 +1,6 @@
 # INDEX｜全站索引
 
-> 原子能力卡 43 张 · 供给卡 17 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
+> 原子能力卡 43 张 · 供给卡 19 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
 
 ## 原子能力卡（domains/）
 
@@ -71,6 +71,8 @@
 | S-16 | ANB 九表项目生命周期方法（飞书业务侧） | D03 | SPEC-ONLY | [supply/S-16-ANB九表项目生命周期方法.md](supply/S-16-ANB九表项目生命周期方法.md) |
 | S-17 | DSH 插件获取闭环（P0–P7＋六决策点＋崩溃级阻断） | D10 | IMPL-PART | [supply/S-17-DSH插件获取闭环.md](supply/S-17-DSH插件获取闭环.md) |
 | S-18 | AI组织变革八 Playbook（PB-001..008／FLOW-01..08／Emergency Guard） | D05 | IMPL-PART | [supply/S-18-AI组织变革八Playbook.md](supply/S-18-AI组织变革八Playbook.md) |
+| S-19 | Echo-Agent 双轨 PRD 与六层规格验收契约（K1–K10／数据合同／门禁） | D01/D07/D09 | IMPL-PART | [supply/S-19-Echo双轨PRD与六层规格验收契约.md](supply/S-19-Echo双轨PRD与六层规格验收契约.md) |
+| S-20 | Vicky 能力图谱四级成熟度与人工责任契约（v1.5） | D05/D09 | SPEC-ONLY | [supply/S-20-Vicky四级成熟度与人工责任契约.md](supply/S-20-Vicky四级成熟度与人工责任契约.md) |
 
 ## 域综述与 Wiki
 

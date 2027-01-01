@@ -72,6 +72,8 @@
 - [S-16 ANB 九表项目生命周期方法（飞书业务侧）](supply/S-16-ANB九表项目生命周期方法.md): SPEC-ONLY
 - [S-17 DSH 插件获取闭环（P0–P7＋六决策点＋崩溃级阻断）](supply/S-17-DSH插件获取闭环.md): IMPL-PART
 - [S-18 AI组织变革八 Playbook（PB-001..008／FLOW-01..08／Emergency Guard）](supply/S-18-AI组织变革八Playbook.md): IMPL-PART
+- [S-19 Echo-Agent 双轨 PRD 与六层规格验收契约（K1–K10／数据合同／门禁）](supply/S-19-Echo双轨PRD与六层规格验收契约.md): IMPL-PART
+- [S-20 Vicky 能力图谱四级成熟度与人工责任契约（v1.5）](supply/S-20-Vicky四级成熟度与人工责任契约.md): SPEC-ONLY
 
 ## 域综述
 - [D01](domains/D01/README.md)

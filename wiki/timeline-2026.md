@@ -50,9 +50,10 @@
 | 2026-08-29 | DSH SOP（元插件安装 deep-research＋skill 沉淀两条提示词；裸 SOP 不建卡） | https://momcozy-in.feishu.cn/wiki/Arc9wVzWTikWYBkOoZTcv4nZnhh |
 | 2026-09-05 | ABI团队数据产品资产交接表创建（更新至 12-09）；📊Vicky项目进展与能力图谱创建（更新至 2027-01-01） | https://momcozy-in.feishu.cn/wiki/HPgGw0VqLinAURkEsnecQRfkndy |
 | 2026-09-12 | 品牌市场中心知识库建设 SOP v1.0＋资料清单 BITABLE（→S-14） | https://momcozy-in.feishu.cn/docx/Nkr2dvLjdoqj4JxB4Osc7Amynyr |
+| 2026-10-01 | 📊Vicky PR Agent 能力图谱与使用手册 v1.5（创建 10-01／更新 11-13；四级成熟度＋五类人工确认＋A4 评测口径；→S-20） | https://momcozy-in.feishu.cn/wiki/ZRWxwg6RfiCwswkW1KccNiAlnB1 |
 | 2026-10-28/29 | ANB 项目管理九表方法（文档＋BITABLE）；品牌运营 PR/SI/守衡-Agent 项目管理 BITABLE 群（→S-16） | https://momcozy-in.feishu.cn/wiki/Ils1w4cIxi8hV9kJNymchtQbnvd |
 | 2026-11-05 | 15 Agent 日报矩阵（Vicky/Know/Market/Diasy/Clone/Source/Echo/Main/Guard/Radar/Shopify/PMO/Emily/GEO/Signal）＋AI日报定时任务提示词 | 见 ledger/feishu-inventory.csv D09 组 |
-| 2026-11-27 | Echo-Agent 海外社媒智能体平台 PRD＋分层规格（2026-11 修订版） | https://momcozy-in.feishu.cn/wiki/LVlewJ8eni7Rs8kaLSXchDhPnVg |
+| 2026-11-27 | Echo-Agent 海外社媒智能体平台 PRD＋分层规格（2026-11 修订版；K1–K10／六层四级证据口径／数据合同四件／门禁六道；→S-19） | https://momcozy-in.feishu.cn/wiki/LVlewJ8eni7Rs8kaLSXchDhPnVg |
 | 2026-12-03 | AD-KB 冲突口径裁决台（BITABLE，S-13 业务侧裁决载体） | https://momcozy-in.feishu.cn/base/XYgvbAo8na9zDBsSmH6ca5dZnPe |
 | 2026-12-17 | AD-Growth 项目文档群：PRD v2.1 业务评审确认稿／专项 v6.0／项目管理六件套（周会/会议/甘特图/进展/规划/复盘） | https://momcozy-in.feishu.cn/wiki/YqE4wY19UicEWhk4Qo4c55D3nRf |
 | 2026-12-20 | 轻量级本体调研与建设方案：以广告投放为例（三态门禁；测试分支修复未合主线，诚实标注；→S-13） | https://momcozy-in.feishu.cn/wiki/J2v0wy8Sfiymhrktu3ScCvrjncd |
@@ -61,4 +62,4 @@
 
 ## 2027-01-01：本萃取任务
 
-W0 基座→W1 盘点（17,610 候选/209 技能）→W2 四批 42 能力卡+11 供给卡→W3 Wiki→W4 治理收口与 push→W5 代码级深潜（33 卡逐一锚定 file:line+测试实物，26 确认/7 降级，新增 L-043，终分布 27/10/3/3）→W6 飞书侧补充（123 对象盘点/5 份精读/新增 S-13..S-16 四张 SPEC-ONLY 供给卡）→W7 技能库缺口盘点（541 项/123 镜像去重/18 漂移对/新增 S-17..S-18 两张 IMPL-PART 供给卡）。台账见 ledger/。
+W0 基座→W1 盘点（17,610 候选/209 技能）→W2 四批 42 能力卡+11 供给卡→W3 Wiki→W4 治理收口与 push→W5 代码级深潜（33 卡逐一锚定 file:line+测试实物，26 确认/7 降级，新增 L-043，终分布 27/10/3/3）→W6 飞书侧补充（123 对象盘点/5 份精读/新增 S-13..S-16 四张 SPEC-ONLY 供给卡）→W7 技能库缺口盘点（541 项/123 镜像去重/18 漂移对/新增 S-17..S-18 两张 IMPL-PART 供给卡）→W8 飞书重点文档续读（Echo PRD＋六层规格→S-19 IMPL-PART 代码锚定；Vicky v1.5→S-20 SPEC-ONLY＋eval_history 09-28 轮逐项复验 PASS；AD-KB 裁决台双口径并列机制补入 S-13；W5 Echo Run 契约漂移解决）。台账见 ledger/。
