@@ -32,6 +32,7 @@
 2. **人读**：[执行方案](EXECUTION-PLAN.md)（侦察结论与波次）→ 各域 README（沉淀/对标/缺口）→ 能力卡
 3. **审计/复算**：[CHARTER.md](CHARTER.md)（准入与证据口径）→ [ledger/grading.md](ledger/grading.md)（A/B/C 全量分级）→ [ledger/inventory.csv](ledger/inventory.csv)（17,610 行）→ 卡内 source 路径回源核验
 4. **术语与历史**：[wiki/glossary.md](wiki/glossary.md)（70+ 本机增量术语）· [wiki/timeline-2026.md](wiki/timeline-2026.md)
+5. **跨机续作**：[HANDOFF-PROMPT.md](HANDOFF-PROMPT.md)（另一台本地电脑从 W10 断点继续的完整执行提示词，随仓库版本化）
 
 ## 仓库结构
 
@@ -41,6 +42,7 @@ supply/             技能供给卡（S-xx，候选层，接入须过三道门�
 wiki/               术语表（语义层）+ 2026 时间线（记忆层）
 ledger/             盘点 CSV、分级台账、排产清单（可复算）
 scripts/            build_inventory / build_skills_inventory / build_index / validate_repo
+HANDOFF-PROMPT.md   跨机续作执行提示词（W10 断点交接）
 ```
 
 ## 安全与边界声明
