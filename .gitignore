@@ -1,0 +1,47 @@
+# === 密钥与凭据：零容忍 ===
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+.env
+.env.*
+*.token
+*credential*
+*password*
+id_rsa*
+id_ed25519*
+
+# === 数据与运行时：一律不入库 ===
+data/
+raw/
+*.sqlite
+*.sqlite3
+*.db
+*.duckdb
+*.log
+*.parquet
+*.feather
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# === 大体积原始介质 ===
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+*.zip
+*.tgz
+*.tar.gz
+*.7z
+
+# === 系统与临时 ===
+.DS_Store
+tmp*/
+.tmp/
+Thumbs.db

@@ -1,0 +1,8 @@
+# llms.txt — summary_2026 LLM 检索入口（W3 定稿）
+
+> /Users/lute/ 2026 年成果萃取层，分类框架对齐 Sage-Native-soul 十大能力域。
+
+## 核心入口
+- [萃取宪章](CHARTER.md): 准入四条、证据态口径、安全底线
+- [执行方案](EXECUTION-PLAN.md): 分波次方案与侦察结论
+- [全站索引](INDEX.md): 每页一行（标题｜域｜摘要｜路径），W3 生成

@@ -1,0 +1,106 @@
+# summary_2026 深度萃取执行方案（分波次）
+
+> 目标：对 `/Users/lute/` 全目录 2026 年成果做深度总结，以 Sage-Native-soul 六仓生态（10 大域 / 36 子模块 / 108 项原子能力）为唯一分类框架，按「宁缺毋滥、面向实际价值、可复用原子能力」原则萃取，沉淀为 LLM Wiki 知识库，落盘 `/Users/lute/summary_2026/`，本地 git 管理并 push 至 `github.com/zjgulai/summary-2026`。
+
+---
+
+## 一、侦察结论（2027-01-01 实测）
+
+### 1.1 资产全景
+
+| 区域 | 实测规模 | 价值判断 |
+|---|---|---|
+| `Project/`（28 个项目） | 约 128G，其中 SI-Agent 102G（**100G 为数据湖，不入库**） | 核心成果区 |
+| `Project/SI-Agent` | docs 8.3M（实验报告/ADR/侦察报告/PMO）、kb 21M、skills 11+3、content-insight 264M、Web 395M | 内容洞察/趋势分析主战场，2026-09~12 持续产出 |
+| `Project/pr-agent` + `pr-agent-prod` | 2.2G + 1.5G；docs 含 adr/sop/specs/retro/templates/tickets | PR 媒体关系 Agent，工程治理文档最完整 |
+| `Project/Echo-Agent` | 4.3G；Reddit VOC 对抗审计、数据契约、MECE 审计、 freshness 审计 | VOC 采集与对抗性验收方法论 |
+| `Project/VOC-Agent` | 940M；PRD 六段式（采集目标→方法→交付→技能→产品→收口验收）、81-Skills.zip | VOC 画像与技能资产 |
+| `Project/kb` + `platform-operations -wiki` | 481M + 1.7G；knowledge-v2（ontology/baselines/candidates/evaluations/fixtures/governance/schemas）+ 知识库五大 SOP 分类 | 知识工程与平台运营 SOP，LLM Wiki 的直接上游 |
+| `Project/any2skills` / `lute_skills_starlink` / `ai-now` | 17 / 8 / **138+8** 项技能；any2skills 含 pipeline/benchmark/prompts | 技能工厂与技能供给层（对应第六仓 paper_to_skills 角色） |
+| `Project/data_scrapy` / `meltwater` | 5.9G / 13G；insight_pipeline、采集工程 | 数据采集工程能力（只萃取方法与契约，不搬数据） |
+| `Project/GEO/Radar/Signal/Daisy-Agent` | 5.1M/43M/3.1M/76M | 轻量 Agent 矩阵，docs/reports 可萃取 |
+| `Desktop/` + `Desktop/对齐/` | 事故复盘、裸模型vs知识库评测对照报告、VOA全景图、产品层规划v5、ABI品牌Agent矩阵汇报PPT、协作SOP | 高价值单点成果（评测/复盘/规划） |
+| `Documents/Codex`（7 个日期目录）+ `Qoder` | 2026-08~10 会话产出 | 按价值筛选，不整体搬运 |
+| `semantica/` + 能力图谱/playbook md | 开源仓克隆 + 自产分析 | 只萃取自产分析，克隆仓不入库 |
+| 全量 Markdown 语料 | **约 19,647 份**（已排除 data/node_modules/venv） | 需分级过滤，预计最终萃取 <5% |
+
+### 1.2 关键约束与风险
+
+1. **敏感文件散布**：多个项目根目录存在 `DDDD.pem`、`luteos.com.key/.pem`、`zhoujian_pachong.pem`、`ai_video.pem` 等私钥，且目标仓库为**公开仓**——必须白名单式入库 + 提交前密钥扫描，双保险。
+2. **远端仓库非空**：`zjgulai/summary-2026` 已有 README（main 分支），先 fetch 合并，不覆盖。
+3. **六仓不在本机**：Career/VOA/Sage 等仓仅作为分类框架引用（以灵魂仓在线权威文档为准），不做本地克隆搬运。
+4. **数据与成果分离**：100G 数据湖、爬取原始数据、媒体文件、venv、node_modules、tmp_* 一律不入库；只萃取「方法、契约、SOP、结论、可复用技能」。
+5. **一条事实只有一个家**：与灵魂仓维护原则一致——同一能力/结论只落一个权威页面，其余用引用；与灵魂仓 106 术语表对齐，不另造同义词。
+
+---
+
+## 二、萃取框架（与灵魂仓 MECE 对齐）
+
+以 D01–D10 十大能力域为一级目录骨架，本机成果按「实际承载的能力」归位（预判映射，Wave 1 盘点后定稿）：
+
+| 域 | 灵魂仓定义 | 本机主要供给源（预判） |
+|---|---|---|
+| D01 租户/主体/配置/目标 | 企业是谁、经营什么 | Desktop/对齐 产品规划、ABI 矩阵、VOC 画像维度 |
+| D02 信号感知与立项 | 变化如何被发现 | Signal-Agent、Radar-Agent、SI-Agent 巡检、meltwater 监测 |
+| D03 事项内核与状态机 | 生命周期与门禁 | pr-agent tickets/retro、SI-Agent PMO、事故复盘 |
+| D04 价值流与场景专业引擎 | 跨境怎么经营 | SI-Agent 爆品洞察/趋势/视频分析、VOC/Echo、GEO-Agent、平台运营五大 SOP |
+| D05 专家目录与组队 | 谁担责、怎么组队 | Daisy-Agent multi_agent_system、ABI 协作 SOP、Echo 多 Agent 审计 |
+| D06 语义/口径/四层知识 | 知识怎么入库检索 | kb、platform-ops-wiki knowledge-v2、裸模型vs知识库评测、本体/码表实验 |
+| D07 独立复核与风险承接 | 怎么查真伪、拦停 | Echo 对抗审计、SI 实验报告三轮稳定性/留出集、audit/acceptance |
+| D08 执行网关与能力准入 | 写动作控权、工具准入 | pr-agent gate/superpowers、any2skills pipeline、技能准入 benchmark |
+| D09 结果复核与归因审计 | 核真态、算增量 | SI 实验报告、CI 周报、retro、评测对照 |
+| D10 端云控制面与运行时 | 壳层/DSH/部署 | DSH 事故复盘、deploy/docker 治理、server_manage、dsh-client-connection |
+| 供给层 P（第六仓角色） | 候选技能供给 | ai-now 138 技能、any2skills、starlink、VOC 81-Skills |
+
+**原子能力卡标准格式**（每项一页，宁缺毋滥的准入门槛）：
+- 能力 ID（本机编号 `L-xxx`）+ 归位域/子模块 + 对标灵魂仓能力 ID（如 `D04-xx`，无对标则标注「本机增量候选」）
+- 解决什么问题 / 输入→输出 / 可复用 SOP 或契约正文 / 证据态（沿用灵魂仓五态：IMPL-GATE / IMPL-PART / SPEC-ONLY / DESIGN / GAP）
+- 来源路径 + 2026 时间锚点 + 复用条件与边界
+- **准入四条**：①可脱离原项目复用；②有原文证据可回溯；③与已萃取项不重复；④对实际经营/研发有价值。四条缺一即降为台账记录，不产出正文页。
+
+---
+
+## 三、分波次执行方案
+
+### Wave 0｜基座与防泄漏（先行，约 0.5 天当量）
+1. `git init` + fetch 远端 main 合并 README；配置 `.gitignore`（`*.pem` `*.key` `*.p12` `data/` `tmp*/` `node_modules/` `.venv/` 等）+ **白名单式 add**（只 add 明确产出的目录）。
+2. 建立目录骨架：`domains/D01..D10/`、`wiki/`（LLM Wiki）、`supply/`（技能供给层）、`ledger/`（盘点与萃取台账）、`scripts/`（校验工具）。
+3. 写入 `CHARTER.md`（萃取宪章：准入四条、证据态口径、一条事实一个家）与 `llms.txt` 骨架。
+4. **验收门**：`git status` 无任何敏感/数据文件；远端 README 保留。
+
+### Wave 1｜全量盘点与价值分级（层层下钻，约 1 天当量）
+1. 脚本扫描全目录 2026 年 md/html/pptx/xlsx 成果（mtime/ctime + 文件名日期锚点双口径），排除数据/依赖/临时目录，生成 `ledger/inventory.csv`（路径、日期、体积、所属项目、初判域）。
+2. 对 28 个项目 + Desktop + Documents + ai-now 逐仓下钻：读 README/AGENTS/CONTEXT/docs 索引，识别每仓「2026 年真正沉淀了什么」。
+3. 三级分级：**A 直接萃取**（可复用方法/契约/SOP/结论）、**B 提炼后萃取**（需从项目上下文剥离）、**C 不萃取**（一次性/过程性/数据/重复），C 类记原因入台账，保证「完全穷尽、可审计」。
+4. 技能资产专项：138+17+8+11 项技能逐一定名、去重、判活性，产出 `supply/skills-inventory.md`。
+5. **验收门**：inventory 覆盖全部候选；A/B 清单（预计 150–300 项）经 MECE 归域无重叠；输出 Wave 2 排产清单。
+
+### Wave 2｜核心原子能力萃取（分 4 批，约 2–3 天当量）
+按价值密度排序分批，每批完成即 commit：
+- **批 2a 知识工程与评测**（D06/D07/D09）：knowledge-v2 本体/基线/评测治理、裸模型vs知识库评测结论、SI 码表三轮稳定性+留出集实验方法论、Echo 对抗审计范式。
+- **批 2b 内容洞察与 VOC 价值流**（D02/D04）：SI 爆品洞察日报框架、趋势/视频分析工作流与数据契约、VOC PRD 六段式、Reddit VOC 数据契约与 freshness 审计、meltwater 监测方法。
+- **批 2c Agent 工程与治理**（D03/D05/D08/D10）：pr-agent ADR/SOP/gate/retro 体系、多 Agent 协作 SOP、DSH 事故复盘、能力准入与 any2skills 流水线、部署与密钥治理教训。
+- **批 2d 技能供给层**（P 层）：从技能盘点中精选真正可复用者（宁缺毋滥，预计 ≤30 项），按原子能力卡收编入 `supply/`，其余仅留台账。
+- **验收门**：每张能力卡四准入齐备、证据可回溯到源路径；域内无重复正文；批间交叉引用就位。
+
+### Wave 3｜LLM Wiki 知识库沉淀（约 1 天当量）
+1. `wiki/` 按四层知识组织（对齐 D06）：**语义层**（术语表，对齐灵魂仓 106 术语，只补本机增量）、**口径层**（指标/码表/维度定义）、**知识层**（每域综述页 + 方法页，双链互引）、**记忆层**（2026 时间线：关键决策/事故/评测/里程碑，含 Desktop 汇报与规划结论）。
+2. 每域一页 `domains/Dxx/README.md` 综述：本机在此域沉淀了什么、能力卡目录、与灵魂仓能力的对标/缺口（GAP 诚实标注）。
+3. 生成 `llms.txt` + 全站索引 `INDEX.md`：面向 LLM 检索的扁平入口（每页一行：标题｜域｜一句话摘要｜路径），页面头部带结构化元数据（domain/capability_id/evidence/date/source）。
+4. **验收门**：任意能力可从 INDEX→域页→能力卡三跳到达；术语与灵魂仓零冲突；无孤儿页。
+
+### Wave 4｜治理收口与交付（约 0.5 天当量）
+1. 自动校验脚本：死链检查、元数据完整性、MECE 归域唯一性、**敏感信息终扫**（正则扫 pem/key/token/密码模式 + 人工抽查）。
+2. 根 README：全景总结（2026 成果地图、十域覆盖热力、萃取统计 A/B/C 数、与灵魂仓生态的关系声明——本仓为本机成果萃取层，非灵魂仓权威正文）。
+3. 分波次 commit（每 Wave 至少 1 个语义化 commit），最终 `git push origin main`。
+4. **验收门**：push 成功、远端可见；台账可复算（每条萃取结论能由源文件独立复核）；交付摘要含统计与缺口清单。
+
+---
+
+## 四、执行纪律
+
+- **断点续传**：每 Wave 结束输出编号断点（W0/W1/W2a…），台账落盘，可随时从断点继续。
+- **宁缺毋滥量化承诺**：19,647 份语料 → 预计正文页 ≤200；宁可台账记 C，不产低价值正文。
+- **不虚构**：所有结论标注源路径与日期；证据不足标 GAP/DESIGN，不冒充已验证。
+- **安全底线**：私钥/凭据/客户原始数据零入库；公开仓提交前双重扫描。
+- **只读源目录**：萃取过程不修改 `/Users/lute/` 下任何原始项目文件。
