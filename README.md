@@ -1,2 +1,59 @@
 # summary-2026
-2026年工作总结
+
+2026 年工作总结 · `/Users/lute/` 全目录成果深度萃取层 · LLM Wiki 知识库
+
+> 分类框架：[Sage-Native-soul](https://github.com/zjgulai/Sage-Native-soul) 六仓生态 **10 大域 / 36 子模块 / 108 项原子能力**。本仓是本机成果的萃取层与候选供给层，**不是灵魂仓权威正文的副本**，也不替代任何源项目仓库。
+
+## 一眼看全
+
+- **盘点**：17,610 份 2026 候选成果（30 集群全覆盖分级）+ 209 项技能专项盘点 → `ledger/`
+- **萃取**：**42 张原子能力卡**（D01–D10 归位）+ **11 张技能供给卡** + 10 篇域综述 + 术语表 + 2026 时间线
+- **证据态**：IMPL-GATE 33 / IMPL-PART 3 / SPEC-ONLY 3 / DESIGN 3（五态口径沿用灵魂仓；GAP 在各域综述中诚实标注）
+- **原则**：宁缺毋滥（准入四条，缺一降台账）、一条事实只有一个家、不虚构（每卡挂源路径与时间锚点）、私钥/凭据/原始数据零入库
+
+## 十域覆盖
+
+| 域 | 主题 | 卡数 | 本机强项 |
+|---|---|---|---|
+| D01 | 租户/配置/目标 | 1 | 产品规划场景目录法（10 类 37 细分 91 工作） |
+| D02 | 信号感知/采集 | 3 | 降级链、证据先行契约、数量守恒验收 |
+| D03 | 事项内核/门禁 | 2 | 业务拍板闭环、P0 四段门 |
+| D04 | 价值流/场景引擎 | 6 | 社媒内容洞察全链（造尺→分解→判断→审计→归因→洞察） |
+| D05 | 专家/组队 | 3 | 多 Agent 编排、14 Agent 矩阵与 OGSM 结算 |
+| D06 | 语义/口径/知识 | 9 | 三层 KB、九层对象、编译器 V2、词表冻结、记忆所有权 |
+| D07 | 独立复核/风险 | 5 | 证据分级、预注册留出、对抗审计、假绿拦截 |
+| D08 | 执行网关/准入 | 6 | 三道门禁、原子发布、边界防线、双闸门推送 |
+| D09 | 结果复核/归因 | 4 | 单变量评测、parity 审计、匹配对照、四态回执 |
+| D10 | 端云/运行时 | 3 | 上下文治理、DSH 事故复盘、部署预检 |
+
+## 怎么读
+
+1. **LLM/检索**：[llms.txt](llms.txt) → [INDEX.md](INDEX.md)（每页一行）→ 能力卡
+2. **人读**：[执行方案](EXECUTION-PLAN.md)（侦察结论与波次）→ 各域 README（沉淀/对标/缺口）→ 能力卡
+3. **审计/复算**：[CHARTER.md](CHARTER.md)（准入与证据口径）→ [ledger/grading.md](ledger/grading.md)（A/B/C 全量分级）→ [ledger/inventory.csv](ledger/inventory.csv)（17,610 行）→ 卡内 source 路径回源核验
+4. **术语与历史**：[wiki/glossary.md](wiki/glossary.md)（70+ 本机增量术语）· [wiki/timeline-2026.md](wiki/timeline-2026.md)
+
+## 仓库结构
+
+```
+domains/D01..D10/   原子能力卡（L-xxx）+ 域综述 README
+supply/             技能供给卡（S-xx，候选层，接入须过三道门禁）
+wiki/               术语表（语义层）+ 2026 时间线（记忆层）
+ledger/             盘点 CSV、分级台账、排产清单（可复算）
+scripts/            build_inventory / build_skills_inventory / build_index / validate_repo
+```
+
+## 安全与边界声明
+
+- 本仓为公开仓：白名单式入库 + 提交前敏感终扫（`scripts/validate_repo.py`），私钥/凭据/token/个人标识符/客户原始数据零入库；
+- 100G 数据湖、爬取原始数据、媒体二进制、第三方安装技能（~120 项）、版权待审原文一律不搬，仅台账登记；
+- 供给层技能是**候选**，不是已验证 SOP；证据不足处标 DESIGN/SPEC-ONLY/GAP，不冒充已验证。
+
+## 复算命令
+
+```bash
+python3 scripts/build_inventory.py        # 重建 17,610 行盘点（只读源目录）
+python3 scripts/build_skills_inventory.py # 重建 209 项技能盘点
+python3 scripts/build_index.py            # 重建 INDEX.md 与 llms.txt
+python3 scripts/validate_repo.py          # 死链/元数据/敏感/禁入文件终扫
+```

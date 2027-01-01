@@ -1,0 +1,88 @@
+# INDEX｜全站索引
+
+> 原子能力卡 42 张 · 供给卡 11 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
+
+## 原子能力卡（domains/）
+
+| ID | 标题 | 域 | 证据态 | 路径 |
+|---|---|---|---|---|
+| L-041 | 产品层规划 v5：场景目录与四档产品组合 | D01 | DESIGN | [domains/D01/L-041-产品层规划场景目录.md](domains/D01/L-041-产品层规划场景目录.md) |
+| L-013 | 多平台采集三级降级链与站点预路由 | D02 | IMPL-GATE | [domains/D02/L-013-采集降级链与站点路由.md](domains/D02/L-013-采集降级链与站点路由.md) |
+| L-020 | Reddit VOC 全链路监测与证据先行数据契约 | D02 | IMPL-GATE | [domains/D02/L-020-RedditVOC全链路契约.md](domains/D02/L-020-RedditVOC全链路契约.md) |
+| L-021 | Meltwater 双通道无损数据产品与数量守恒验收 | D02 | IMPL-GATE | [domains/D02/L-021-Meltwater双通道守恒验收.md](domains/D02/L-021-Meltwater双通道守恒验收.md) |
+| L-028 | 业务拍板闭环（AI 预填 → 业务确认 → 自动拉回 → 决策档案） | D03 | IMPL-GATE | [domains/D03/L-028-业务拍板闭环.md](domains/D03/L-028-业务拍板闭环.md) |
+| L-029 | P0 四段门修复阶梯（Contain→Reproduce→Refactor→Candidate） | D03 | IMPL-GATE | [domains/D03/L-029-P0四段门修复阶梯.md](domains/D03/L-029-P0四段门修复阶梯.md) |
+| L-014 | 爆品洞察日报框架（七段式与口径对账） | D04 | IMPL-GATE | [domains/D04/L-014-爆品洞察日报框架.md](domains/D04/L-014-爆品洞察日报框架.md) |
+| L-015 | 视频深解析：证据可指认的 claim 结构卡 | D04 | IMPL-GATE | [domains/D04/L-015-视频深解析结构卡.md](domains/D04/L-015-视频深解析结构卡.md) |
+| L-016 | 视频评论洞察：采样覆盖与证据模式分级 | D04 | IMPL-GATE | [domains/D04/L-016-评论洞察采样覆盖.md](domains/D04/L-016-评论洞察采样覆盖.md) |
+| L-017 | 趋势联动判定：两类证据永不混谈 | D04 | IMPL-GATE | [domains/D04/L-017-趋势联动判定.md](domains/D04/L-017-趋势联动判定.md) |
+| L-019 | 爆款视频跨证据深度洞察（咨询式 Insight Brief） | D04 | IMPL-PART | [domains/D04/L-019-爆款深度洞察Brief.md](domains/D04/L-019-爆款深度洞察Brief.md) |
+| L-023 | GEO 六节点可审计工作流与真实验收核验 | D04 | DESIGN | [domains/D04/L-023-GEO六节点工作流.md](domains/D04/L-023-GEO六节点工作流.md) |
+| L-031 | 多 Agent 编排与完成判定（验证器批准完成） | D05 | IMPL-GATE | [domains/D05/L-031-多Agent编排与完成判定.md](domains/D05/L-031-多Agent编排与完成判定.md) |
+| L-035 | 指令补丁自进化（带来源的最小 diff） | D05 | IMPL-GATE | [domains/D05/L-035-指令补丁自进化.md](domains/D05/L-035-指令补丁自进化.md) |
+| L-042 | ABI 协作 SOP：14 Agent 矩阵、六层能力模型与 OGSM 结算口径 | D05 | SPEC-ONLY | [domains/D05/L-042-ABI协作SOP与结算口径.md](domains/D05/L-042-ABI协作SOP与结算口径.md) |
+| L-002 | 知识库三层架构（L1 静态 KB → L2 采集索引 → L3 实时查询） | D06 | IMPL-PART | [domains/D06/L-002-知识库三层架构.md](domains/D06/L-002-知识库三层架构.md) |
+| L-003 | 九层知识对象模型（平台运营 AI 知识底座） | D06 | IMPL-PART | [domains/D06/L-003-九层知识对象模型.md](domains/D06/L-003-九层知识对象模型.md) |
+| L-004 | 知识编译器 V2：P0–P6 门禁流水线与候选区隔离 | D06 | SPEC-ONLY | [domains/D06/L-004-知识编译器V2门禁流水线.md](domains/D06/L-004-知识编译器V2门禁流水线.md) |
+| L-005 | 方法原子萃取法（仓库 → dossier → 原子 → Skill 组合 → 迁移边界） | D06 | DESIGN | [domains/D06/L-005-方法原子萃取法.md](domains/D06/L-005-方法原子萃取法.md) |
+| L-006 | 受控词表归纳与三轮稳定性实验 | D06 | IMPL-GATE | [domains/D06/L-006-受控词表归纳与稳定性实验.md](domains/D06/L-006-受控词表归纳与稳定性实验.md) |
+| L-022 | VOC 平台维度体系与业务价值锚点 | D06 | SPEC-ONLY | [domains/D06/L-022-平台维度与价值锚点.md](domains/D06/L-022-平台维度与价值锚点.md) |
+| L-024 | 舆情边界与口径隔离（sentinel 独立子包） | D06 | IMPL-GATE | [domains/D06/L-024-舆情边界口径隔离.md](domains/D06/L-024-舆情边界口径隔离.md) |
+| L-026 | 记忆三层所有权与五层存储模型（M0–M4） | D06 | IMPL-GATE | [domains/D06/L-026-记忆所有权分层.md](domains/D06/L-026-记忆所有权分层.md) |
+| L-040 | 口径唯一真源与动态注入（decision registry） | D06 | IMPL-GATE | [domains/D06/L-040-口径唯一真源.md](domains/D06/L-040-口径唯一真源.md) |
+| L-001 | 证据分级与来源八字段标注 | D07 | IMPL-GATE | [domains/D07/L-001-证据分级与来源八字段.md](domains/D07/L-001-证据分级与来源八字段.md) |
+| L-007 | 预注册留出集验证与未放行处置 | D07 | IMPL-GATE | [domains/D07/L-007-预注册留出集验证.md](domains/D07/L-007-预注册留出集验证.md) |
+| L-009 | 对抗性审计（只否定、只追问，绝不代产） | D07 | IMPL-GATE | [domains/D07/L-009-对抗性审计.md](domains/D07/L-009-对抗性审计.md) |
+| L-010 | 假绿拦截（绿灯 ≠ 结论为真） | D07 | IMPL-GATE | [domains/D07/L-010-假绿拦截.md](domains/D07/L-010-假绿拦截.md) |
+| L-038 | 生成产物渲染验证与安全交付 | D07 | IMPL-GATE | [domains/D07/L-038-生成产物渲染验证.md](domains/D07/L-038-生成产物渲染验证.md) |
+| L-012 | 技能三道质量门禁与低效用治理 | D08 | IMPL-GATE | [domains/D08/L-012-技能三道质量门禁.md](domains/D08/L-012-技能三道质量门禁.md) |
+| L-027 | 跨项目深度解耦纪律（读写清零与豁免登记） | D08 | IMPL-GATE | [domains/D08/L-027-跨项目解耦纪律.md](domains/D08/L-027-跨项目解耦纪律.md) |
+| L-030 | 不可变产物原子发布与只读对账 | D08 | IMPL-GATE | [domains/D08/L-030-原子发布与只读对账.md](domains/D08/L-030-原子发布与只读对账.md) |
+| L-032 | Agent 边界与三层安全防线 | D08 | IMPL-GATE | [domains/D08/L-032-Agent边界与安全防线.md](domains/D08/L-032-Agent边界与安全防线.md) |
+| L-033 | Agent 工具接口设计（可选、透明、可分页） | D08 | IMPL-GATE | [domains/D08/L-033-Agent工具接口设计.md](domains/D08/L-033-Agent工具接口设计.md) |
+| L-039 | 多群推送双闸门与分级套餐 | D08 | IMPL-GATE | [domains/D08/L-039-多群推送双闸门.md](domains/D08/L-039-多群推送双闸门.md) |
+| L-008 | 裸模型 vs 知识库评测对照范式（单变量对比） | D09 | IMPL-GATE | [domains/D09/L-008-裸模型vs知识库评测范式.md](domains/D09/L-008-裸模型vs知识库评测范式.md) |
+| L-011 | 数据新鲜度 parity 审计与指针诚实化 | D09 | IMPL-GATE | [domains/D09/L-011-数据新鲜度parity审计.md](domains/D09/L-011-数据新鲜度parity审计.md) |
+| L-018 | 同标签匹配对照归因（双冻结闸门） | D09 | IMPL-GATE | [domains/D09/L-018-匹配对照归因.md](domains/D09/L-018-匹配对照归因.md) |
+| L-025 | 外部动作四态回执（produced ≠ delivered） | D09 | IMPL-GATE | [domains/D09/L-025-外部动作四态回执.md](domains/D09/L-025-外部动作四态回执.md) |
+| L-034 | 运行时上下文治理（状态栏、压缩与缓存前缀保全） | D10 | IMPL-GATE | [domains/D10/L-034-上下文治理与缓存保全.md](domains/D10/L-034-上下文治理与缓存保全.md) |
+| L-036 | DSH 桌面启动崩溃事故复盘（重复 loader entry） | D10 | IMPL-GATE | [domains/D10/L-036-DSH启动崩溃复盘.md](domains/D10/L-036-DSH启动崩溃复盘.md) |
+| L-037 | 部署前后只读一致性预检（镜像即本地、前后端同代） | D10 | IMPL-GATE | [domains/D10/L-037-部署一致性预检.md](domains/D10/L-037-部署一致性预检.md) |
+
+## 技能供给卡（supply/）
+
+| ID | 标题 | 对标域 | 证据态 | 路径 |
+|---|---|---|---|---|
+| S-01 | FactFrame 产品真态与可靠执行体系（9 技能簇） | D08-06 幂等 Outbox / D09-01 真态核验 / D01-04 主数据 | IMPL-PART | [supply/S-01-FactFrame体系.md](supply/S-01-FactFrame体系.md) |
+| S-02 | 公司深度调研 v2（多源交叉验证） | D04 场景专业能力 / D06 证据口径 | IMPL-PART | [supply/S-02-公司深度调研.md](supply/S-02-公司深度调研.md) |
+| S-03 | 竞争格局分析 v2（可复现决策级分析） | D04 场景专业能力 | SPEC-ONLY | [supply/S-03-竞争格局分析.md](supply/S-03-竞争格局分析.md) |
+| S-04 | 跨境选品数据提取（详情页优先与硬校验门） | D02 采集工程 / D01-04 商品主数据 | SPEC-ONLY | [supply/S-04-跨境选品提取.md](supply/S-04-跨境选品提取.md) |
+| S-05 | 评论分析双技能（四 Agent 分析 + 多平台摘要） | D04 VOC 场景 | SPEC-ONLY | [supply/S-05-评论分析双技能.md](supply/S-05-评论分析双技能.md) |
+| S-06 | Agent 技能设计标准化（每句话过反事实检验） | D08-10 能力登记准入 | IMPL-PART | [supply/S-06-技能设计标准化.md](supply/S-06-技能设计标准化.md) |
+| S-07 | 体验标注 JSON 编码合同（11 字段闭集） | D06 语义口径 / D04 VOC | IMPL-GATE | [supply/S-07-体验标注编码合同.md](supply/S-07-体验标注编码合同.md) |
+| S-08 | smyw 单文件变更预览（spec→可交互 HTML→结构化反馈） | D10 壳层交互 / D03 交接契约 | IMPL-GATE | [supply/S-08-smyw变更预览.md](supply/S-08-smyw变更预览.md) |
+| S-10 | 个人公开信息 OSINT 审计（授权与置信度闭环） | D07 独立复核 / D06 证据分级 | IMPL-GATE | [supply/S-10-OSINT审计工作流.md](supply/S-10-OSINT审计工作流.md) |
+| S-11 | any2skills Agent 工程六技能（引用卡） | D05/D08/D10/D07 | IMPL-GATE | [supply/S-11-Agent工程六技能.md](supply/S-11-Agent工程六技能.md) |
+| S-12 | SI 视频分析十技能（引用卡） | D04/D06/D07/D09/D10 | IMPL-GATE | [supply/S-12-SI视频分析十技能.md](supply/S-12-SI视频分析十技能.md) |
+
+## 域综述与 Wiki
+
+| 页面 | 说明 |
+|---|---|
+| [domains/D01/README.md](domains/D01/README.md) | D01 域综述：沉淀/对标/缺口 |
+| [domains/D02/README.md](domains/D02/README.md) | D02 域综述：沉淀/对标/缺口 |
+| [domains/D03/README.md](domains/D03/README.md) | D03 域综述：沉淀/对标/缺口 |
+| [domains/D04/README.md](domains/D04/README.md) | D04 域综述：沉淀/对标/缺口 |
+| [domains/D05/README.md](domains/D05/README.md) | D05 域综述：沉淀/对标/缺口 |
+| [domains/D06/README.md](domains/D06/README.md) | D06 域综述：沉淀/对标/缺口 |
+| [domains/D07/README.md](domains/D07/README.md) | D07 域综述：沉淀/对标/缺口 |
+| [domains/D08/README.md](domains/D08/README.md) | D08 域综述：沉淀/对标/缺口 |
+| [domains/D09/README.md](domains/D09/README.md) | D09 域综述：沉淀/对标/缺口 |
+| [domains/D10/README.md](domains/D10/README.md) | D10 域综述：沉淀/对标/缺口 |
+| [wiki/glossary.md](wiki/glossary.md) | 术语表（本机增量，对齐灵魂仓 106 术语） |
+| [wiki/timeline-2026.md](wiki/timeline-2026.md) | 2026 时间线（记忆层） |
+| [supply/README.md](supply/README.md) | 供给层总览与去重/重分类记录 |
+| [ledger/grading.md](ledger/grading.md) | A/B/C 分级台账（30 集群全覆盖） |
+| [ledger/wave2-backlog.md](ledger/wave2-backlog.md) | W2 排产清单 |
+| [CHARTER.md](CHARTER.md) | 萃取宪章 |
+| [EXECUTION-PLAN.md](EXECUTION-PLAN.md) | 分波次执行方案 |
