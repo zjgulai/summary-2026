@@ -57,6 +57,7 @@
 - [L-018 同标签匹配对照归因（双冻结闸门）](domains/D09/L-018-匹配对照归因.md): D09 · IMPL-PART
 - [L-025 外部动作四态回执（produced ≠ delivered）](domains/D09/L-025-外部动作四态回执.md): D09 · IMPL-GATE
 - [L-053 结论卡可证伪门禁：主张必含数字且无形容词、决策含义必须是动作](domains/D09/L-053-结论卡可证伪门禁.md): D09 · IMPL-GATE
+- [L-055 每日复盘的三同对照与未测纪律：部分日不比趋势、缺源写未测、零增量不等于无失败](domains/D09/L-055-每日复盘三同对照与未测纪律.md): D09 · IMPL-GATE
 - [L-034 运行时上下文治理（状态栏、压缩与缓存前缀保全）](domains/D10/L-034-上下文治理与缓存保全.md): D10 · IMPL-GATE
 - [L-036 DSH 桌面启动崩溃事故复盘（重复 loader entry）](domains/D10/L-036-DSH启动崩溃复盘.md): D10 · IMPL-GATE
 - [L-037 部署前后只读一致性预检（镜像即本地、前后端同代）](domains/D10/L-037-部署一致性预检.md): D10 · IMPL-GATE

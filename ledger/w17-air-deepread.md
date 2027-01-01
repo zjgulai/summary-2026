@@ -35,6 +35,10 @@ ad-creative（5.1 KB vs 台账 20.4 KB）、content-strategy（12.4 vs 12.0 KB�
 - mas_router_method 的 `.test.mjs` 以 node v22 原生测试运行器执行，无需安装依赖。
 - 项目源目录只读，未写入任何文件（pytest 缓存目录未生成）。
 
-## 5. W18 待办
+## 5. W18 结果（2027-01-01 收口）
+
+每日复盘已精读建卡为 L-055（D09，IMPL-GATE，20 个用例本机实跑通过）；其余「未精读」项继续挂起。
+
+原待办：
 
 收口：域综述「对标与缺口」段补新卡口径、wiki/timeline 追加第三机里程碑、EXECUTION-PLAN W17/W18 完成记录、build_index + validate + 提交推送；可选精读上表「未及精读」项。

@@ -280,3 +280,15 @@
 - 建卡 4 张（IMPL-GATE）：L-051 验收棘轮地板（D07）、L-052 唯一判定表（D07）、L-053 结论卡可证伪门禁（D09）、L-054 双视图体积对账（D10）；均有本机实跑实物。
 - 不建卡登记：2 项自研方法论技能（无代码）、第三方 2 项、每日复盘/VLM 标注链/工作流等未及精读项登记为 W18 候选。
 - 台账：`ledger/w17-air-deepread.md`。
+
+### Wave 18｜治理收口（MacBook Air）
+
+- 补精读每日复盘模块：ADR-0024 三同对照 + `tools/daily_review` 实现 + 20 个 unittest 用例本机实跑通过 → L-055（D09，IMPL-GATE）。
+- 域综述 D07/D09/D10 卡片表补齐（含 W14 漏登的 L-049/L-050），根 README 计数更新为 55 域卡（IMPL-GATE 33／IMPL-PART 16／SPEC-ONLY 3／DESIGN 3），时间线追加第三机里程碑。
+
+### Wave 16–18 完成记录（2027-01-01）
+
+- 提交链：d8c31d8（W16 盘点）→ e7f37f8（W17 四卡）→ W18 收口提交；远端以 `git ls-remote origin main` 核验。
+- 新增 5 张域卡全部 IMPL-GATE，均有本机实跑实物；2 项自研方法论技能因无代码不建卡，只登记。
+- 仍挂起：W17 台账「未及精读」项（图片标注 VLM 链、飞书卡片帧、FastGPT 多租户隔离证据、Desktop/workflows 三条工作流）；Mac-mini-bound 项不变；备份线仍绑定 Mac mini。
+- 本机网络约束：HTTPS git 中断，fetch/push 走 SSH；无 gh。
