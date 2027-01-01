@@ -36,3 +36,11 @@ Profile 三层组装：Base Bundle → **Bundle Patch（自动）**（dsh.profil
 
 - IMPL-GATE：日志路径、调用栈、行号、grep 命中数均实测记录。
 - 边界：重启后行为当时未验证；本卡记录根因与修复方法，不声明生产已恢复。
+
+## 代码级证据（W5e 深潜，2027-01-01，含修复持久化复验）
+
+- **复盘实物在案**：`/Users/lute/Desktop/【事故复盘】2026-09-18-DSH-Desktop-启动崩溃-product-factory-workbench重复注册.md` 存在。
+- **修复备份在案**：`~/.dsh/profiles/desktop/cordis.patch.yml.bak.20260918-220320` 存在——时间戳与卡片记录逐字一致。
+- **修复持久化复验 PASS**：当前 `cordis.patch.yml` 中 product-factory-workbench 仅 2 处命中且**均为注释**（L51/L53，记录事故原因与日期），无重复 insert entry——方案 A（删手动层重复、保留 Bundle 单一真源）修复至今未回潮。
+- **边界注记**：assertUniqueEntryIds 断言代码属 DSH 平台侧，不在本机证据边界；本机可验证的是配置修复态与复盘/备份实物。
+- **校准**：IMPL-GATE 确认。详见 `ledger/w5-code-audit.md`。

@@ -76,7 +76,26 @@
 3. **meltwater identity 硬门**：sha256 格式非法即拒（fullmatch），主键规则不是约定而是异常——与 operation_receipt delivered 硬门同范式。
 4. Echo Run 契约字段漂移如实注记，不外推。
 
-### 进度
-- W5a：7 卡（4 确认 / 3 降级）✅ b3c5173；W5b：7 卡（6 确认 / 1 降级）✅ db65e93；W5c：8 卡（7 确认 / 1 降级）✅ 2be498e；W5d：3 卡（2 确认 / 1 降级）✅。累计 25/33。
-- **L-026/027/038 并入 W5e**（any2skills/D10 + 跨项目集群，共 8 卡：L-012/026/027/030/034/036/037/038）。
-- 待办：W5e 8 卡、W5f 校准汇总+新增代码卡+INDEX 重建+终扫。
+## W5e — any2skills/D10/跨项目集群（8 卡，2027-01-01 完成，含原未分配 L-026/027/038）
+
+| 卡 | 原态 | 校准态 | 实现代码锚点 | 门禁测试实物 |
+|---|---|---|---|---|
+| L-012 三道质量门禁 | IMPL-GATE | **IMPL-GATE 确认** | any2skills `pipeline/build-skill.mjs` L19 gate-receipt 契约/L600 gateReceipt/L632-633 runId 绑定/L651 receiptOut/L667 gate；build-task-suite/publish-task-suite/freeze-outputs 同含 gate 逻辑 | registry 实物：gate2-answers/report/stable（strict+普通）JSON、gate3-report.json/gate3-runs.partial.json（含 rust-book-cn 变体）、task-suite-assessment.v1.json、tiers.json；experiments/probe-task-headroom.mjs |
+| L-026 记忆所有权分层 | IMPL-GATE | **IMPL-PART 降级** | pr-agent `vicky_memory.py` save/save_with_id L101-127（chat_id+open_id 作用域）、save_todo/close_todo L166-209、bitable_add_todo L229；vicky_context.py _is_scoped L304。**未落码**：M0–M4 五层/提升四门/请求级 ledger（ledger_id/TTL/promote grep 无命中）——ADR 已决迁移 D3 成文但未完全落地 | test_vicky_memory_write（成功/写失败 false）/ test_vicky_nmem_recall / test_vicky_query / test_vicky_context 19 用例 |
+| L-027 跨项目解耦 | IMPL-GATE | **IMPL-GATE 确认（清零复验 PASS）** | pr-agent tools grep `INSERT INTO si.`/`si.social_posts` 零命中；SI tools grep `from tools.pr_intel`/`import pr_intel`/`pr.duckdb` 零命中（2027-01-01 双向全量实测）；risk_scorer.py L36 ADR-0041 注释/L169 SELECT/L206 UPDATE 均落自有表 vicky_social_posts | 双向 grep 清零即复验证据；L-024 的 sentinel 越界属仓内子包边界，不构成本卡反例 |
+| L-030 原子发布对账 | IMPL-GATE | **IMPL-GATE 确认（消费侧实证）** | SI `tools/social/sync/publish_transaction.py` L9 状态机每步落 receipt 失败即止损/L15 commit 前失败 current 不动+清场+告警/L17 rolled_back 回执/L18 双端落盘/RECEIPT_DIR L70/StageError L80/LockBusy L87/_sha256_file L101；`release_ops.py` L178 临时名+os.replace/L299-316 原子换 current 符号链接 | test_publish_transaction.py（delta missing/size mismatch、shard 覆盖均衡、materialize links、as_of 单调）/ test_card_publish.py。注：dirfd/O_NOFOLLOW 负例清单为 SOP 加固项（技能目录仅 SKILL.md） |
+| L-034 上下文治理 | IMPL-GATE | **IMPL-GATE 确认** | 技能实体 manage-agent-context + 工作流 manage-agent-context.json；消费侧回显案例与 L-032 同源（audit_guardrails metadata reason/latency_ms 回显）。注：压缩管线/前缀保全运行态强制在 DSH 平台层，超出本机证据边界 | 发布工作流 JSON + registry |
+| L-036 DSH 崩溃复盘 | IMPL-GATE | **IMPL-GATE 确认（修复持久化复验 PASS）** | 复盘 MD 在案（Desktop）；备份 cordis.patch.yml.bak.20260918-220320 时间戳与卡逐字一致；当前 cordis.patch.yml 中 product-factory-workbench 仅 2 处命中且均为注释（L51/L53），无重复 insert entry——修复未回潮 | 配置态复验即证据；assertUniqueEntryIds 属 DSH 平台代码（边界注记） |
+| L-037 部署预检 | IMPL-GATE | **IMPL-GATE 确认** | SI `skills/deploy-preflight/` 完整实物：manifest.yaml+references+scripts/check_prod.py+tests/fixtures | test_check_prod.py / test_preflight_acceptance.py——带验收测试的技能，非裸 SOP |
+| L-038 渲染验证 | IMPL-GATE | **IMPL-GATE 确认** | 技能实体 validate-generated-artifacts + 工作流 validate-generated-artifacts.json；消费侧 SI a2_preview_send.py 预览链、pr-agent test_weekly_runner_generates_html_but_does_not_push（生成与交付分离验收） | 发布工作流 JSON + 消费侧测试。注：隔离渲染运行态在 harness 层 |
+
+### W5e 发现登记
+1. **L-026 设计-实现落差**：ADR-0084 五层模型/提升四门/请求级台账未落码，当前为 chat 级作用域存储+待办台账——与卡片「已知缺陷登记」段一致，降 IMPL-PART。
+2. **两项 live 复验 PASS**：L-027 跨项目读写双向清零、L-036 配置修复持久化（仅注释引用）——解耦与修复声明经 2027-01-01 实测仍成立。
+3. **L-037 是带脚本+验收测试的完整技能**（check_prod.py + test_preflight_acceptance.py），与裸 SOP（L-029/L-030 技能目录）形成对照——技能型证据态须逐个查目录实物，不可一概而论。
+4. **publish_transaction 双端回执**（本机+服务器）是「回执≠现态」doctrine 的跨端实体，与 L-025 四态回执互补。
+
+### 进度（W5 深潜完成 33/33）
+- W5a：7 卡（4 确认 / 3 降级）✅ b3c5173；W5b：7 卡（6 确认 / 1 降级）✅ db65e93；W5c：8 卡（7 确认 / 1 降级）✅ 2be498e；W5d：3 卡（2 确认 / 1 降级）✅ f3aa459；W5e：8 卡（7 确认 / 1 降级）✅。
+- **累计：33 卡全部深潜完毕，26 确认 / 7 降级**（降级：L-001/008/010/018/024/026/029）。
+- 待办：W5f 收口（新增代码级卡评估、十域 README 计数、INDEX/llms.txt 重建、终扫、push、交付摘要）。
