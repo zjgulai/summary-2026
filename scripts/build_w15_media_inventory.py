@@ -18,7 +18,7 @@ SKIP_DIRS = {"node_modules", ".git", "__pycache__", ".venv", "venv", ".cache", "
 SENSITIVE_PARTS = {"述职", "baoxiao", "bxjt", "yq", "桌面 - Pray.Chow的MacBook Pro",
                    "桌面 - lute的MacBook Pro (573)", "桌面 - lute的MacBook Pro",
                    "文稿 - Pray.Chow的MacBook Pro", "文稿 - lute的MacBook Pro (573)",
-                   "用所选项目新建的文件夹", "图片"}
+                   "用所选项目新建的文件夹", "图片", "lute_job_sum"}
 SENSITIVE_FILE_KW = ("学历", "身份证", "简历", "转正", "报销", "工资", "合同", "offer",
                      "密钥", "secret", "credential", "token", ".pem", ".key")
 EXT_TYPES = {
@@ -33,6 +33,7 @@ EXT2TYPE = {e: t for t, s in EXT_TYPES.items() for e in s}
 JSON_DATA_HINT = re.compile(r"(^|/)(data|datasets?|samples?|fixtures?|outputs?|results?|eval-reports?|reports?)(/|$)", re.I)
 
 USAGE_RULES = [
+    ("数据集/样本", re.compile(r"(Brand_)?Data_Lake|数据湖", re.I)),
     ("截图/过程件", re.compile(r"(截图|截屏|screenshot|screen[-_]?shot|^shot|录屏|recording|验证|verify|debug|test[-_]?|ci-|m3b-|wx\d+|img_\d+|image_\d+|untitled|pasted|clipboard|^tmp|^temp|_bak|备份)", re.I)),
     ("品牌/图标资产", re.compile(r"(^|/)(assets?|icons?|brand|logo|logos|favicons?|avatars?|badges?)(/|$)|brand|logo|icon", re.I)),
     ("生成/渲染产物", re.compile(r"(^|/)(output|outputs|generated|renders?|rendered|dist|build|results?|exports?|eval-reports?|evals?|reports?|figures)(/|$)", re.I)),

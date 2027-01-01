@@ -252,3 +252,24 @@
 - 仓库终态：**48 域卡（IMPL-GATE 27／IMPL-PART 15／SPEC-ONLY 3／DESIGN 3）＋24 供给卡（IMPL-GATE 6／IMPL-PART 8／SPEC-ONLY 10）**，INDEX/llms.txt 同步。
 - 跨机边界维持：数据湖 Google Drive 备份与「备份完成对账监控」定时任务绑定 Mac mini；本机未重启备份、未创建重复监控。
 - Mac-mini-bound 挂起项（不降级既有卡）：Echo verify_daily_run.py 漂移、anb-reusable 查找、Run 契约字段漂移、DR-T7 门禁代码、Magpie-Horch decisions.json/adr-agent-records 门禁、sidebar-entry-core.ts、S-20 eval_history 复验。
+
+## 十一、Wave 16–18｜MacBook Air (7) 第三机续作（2027-01-01 追加）
+
+执行机 MacBook Air (7)，仓库克隆 `~/summary-2026`，基线 main=336c8b6，validate PASS（106 md／74 卡）。网络：HTTPS git 在本机被中断，fetch/push 走 SSH（已以仓库账号认证）；本机无 gh，远端核验改用 `git ls-remote origin main`。
+
+### Wave 16｜本机全量盘点
+
+- 文档类：`scripts/build_w16_inventory.py`（W10 口径＋体量桶），输出 `ledger/w16-air-inventory.csv` 与 `ledger/w16-air-bulk.csv`。
+- 媒体与数据：`scripts/build_w15_media_inventory.py air`，输出 `ledger/w15-media-inventory-air.csv` 与 `w15-media-summary-air.csv`；修正数据湖被误判为品牌资产的用途规则。
+- Nowledge Mem：`nmem` 元数据盘点，输出 `ledger/w16-air-nowledge.csv`（零正文）。
+- 台账：`ledger/w16-air-inventory.md`。
+
+### Wave 16 完成记录（2027-01-01）
+
+- 文档类候选 8,443：与 MacBook Pro 626 字节级相同 201、与 Mac mini 同名同体积 358、净新增 7,884。主体为本机独有项目 `audit_multi_content`（6,490）、`Knowledge`（876）、`mas_router_method`（450）。
+- 体量桶只记数量/体积不入明细：运行流水与数据湖输出 46,114 文件 2.35 GB；技能正文镜像 5,470 文件；Downloads 项目仓早期快照 582 文件；第三方仓源码 358 文件。
+- 媒体与数据（2026）：19,134 个文件约 9.9 GB，主体为 `Brand_agent` 数据湖抓取素材（视频 386 个 6.8 GB）；设计源 0；Photos/Movies 未扫。
+- 技能：`~/.claude/skills` 147 项中 137 项与 W7 字节级相同、6 项漂移、4 项净新增；`~/.agents/skills` 2 项净新增。
+- Nowledge 本机实例：282 记忆／397 线程／99,901 消息（仅元数据）；与 W9 无内容哈希可去重，按独立设备实例登记。
+- 排除：个人述职类目录整目录不登记；凭据文件按扩展名与关键字双重排除。
+- 下一步 W17：对本机独有项目（内容治理 Guard、ANB 路由方法、品牌营销 MAS、工作流）做缺口分级与精读，核心机制须在本机锚定 file:line＋测试实物；W18 收口。

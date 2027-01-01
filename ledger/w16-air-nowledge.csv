@@ -1,0 +1,9 @@
+unit_type,count,avg_importance,w9_title_keyword_overlap,top_month
+fact,46,0.68,7,2026-11
+plan,45,0.7,4,2026-11
+procedure,43,0.7,11,2026-10
+event,41,0.7,7,2026-11
+learning,41,0.73,11,2026-11
+decision,35,0.84,7,2026-11
+context,23,0.78,4,2026-11
+preference,8,0.7,0,2026-11
