@@ -36,3 +36,12 @@ source:
 ## 复用条件
 
 任何 Agent 上线前安全评审：边界清单+护栏三层+可逆性分级+服务端真值+双向评估五件套；「模型自报政策事实」是必须清零的反模式。
+
+## 代码级证据（W5c 深潜，2027-01-01）
+
+- **执行层护栏实体**：`pr-agent/tools/pr_intel/audit_guardrails.py`——Pi（Inflection）风格反射预检（L2-12 设计原则：纯正则+确定性词典，平均 <10ms，零大模型调用；实测过滤 70%+ 无风险或极端确定性内容）。
+- **三路分流**：`fast_audit_pass` L44 返回 DIRECT_HIT / PASS / NEED_LLM——严重红线直锁一级舆情不等 LLM 排队；纯营销零 Token 放行；疑似负面送深度研判。
+- **双向评估的代码实体**：CRITICAL_REDLINE_PATTERNS L20-26（CPSC/FDA 召回、起火/爆炸、窒息/触电、集体诉讼）=「应拒绝」侧；BENIGN_PASS_PATTERNS L29-34 =「应放行」侧；SUSPICIOUS_NEGATIVE L37-41 = 中间带。两侧都建特征表，正是卡片「双向评估」纪律。
+- **门禁测试**：`tests/test_audit_harness_suite.py` 引用 fast_audit_pass；发布工作流 `any2skills/pipeline/curation/workflows/define-agent-boundaries-and-safeguards.json`。
+- **范围注记**：八步全套为 SOP；执行层护栏+双向分流+成本分级有代码实体。
+- **校准**：IMPL-GATE 确认。详见 `ledger/w5-code-audit.md`。

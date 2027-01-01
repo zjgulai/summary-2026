@@ -36,3 +36,11 @@ Agent 增多后点对点通信失控、并发写冲突、同质趋同、级联�
 ## 复用条件
 
 任何多 Agent 系统设计评审与任务循环设计；八步+三停止条件可直接作为设计检查清单。
+
+## 代码级证据（W5c 深潜，2027-01-01）
+
+- **发布门禁实物**：技能实体 `any2skills/skills/coordinate-agent-work-and-verification/` + 工作流 `pipeline/curation/workflows/coordinate-agent-work-and-verification.json` + `pipeline/registry/task-skill-suite.v1.json` 登记。
+- **消费侧代码（完成判定子机制）**：pr-agent `operation_receipt.py` delivered 须回读证据（L77 ValueError）=「独立于产出方的证据通道」；test_produced_is_not_delivered / test_success_without_readback_is_failed 钉住「产出方不得自宣完成」。
+- **消费侧代码（独立审核）**：SI `audit.py` 独立审计 fail-closed（L-009/W5a 锚点）——审核者独立于产出方、缺失语义不放行。
+- **范围注记**：八步设计清单整体为 SOP；「验证器批准完成」「独立证据通道」两个子机制有消费侧代码+测试。
+- **校准**：IMPL-GATE 确认。详见 `ledger/w5-code-audit.md`。

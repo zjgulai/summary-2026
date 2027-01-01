@@ -43,7 +43,27 @@
 4. **linkage.py 缺失语义三态**（match/no_match/not_applicable）与 audit.py 缺失语义规则同源——本机「缺失≠零」纪律跨模块一致。
 5. SI 日报「绝不拿前日样本回填」+ comment_coverage fail-closed 与 L-014 卡片「部分失败不报无新增」完全对应。
 
+## W5c — pr-agent 治理集群（8 卡，2027-01-01 完成）
+
+| 卡 | 原态 | 校准态 | 实现代码锚点 | 门禁测试实物 |
+|---|---|---|---|---|
+| L-025 四态回执 | IMPL-GATE | **IMPL-GATE 确认** | pr-agent `tools/pr_intel/operation_receipt.py`：L5-8 四态定义（produced/delivered/failed/blocked）；STATUSES L31；new_operation_id L39；record_produced L57；**record_delivered L77：无 message_id/url 回读证据即 ValueError**；record_failed L89 / record_blocked L103 | test_operation_receipt.py：test_produced_is_not_delivered / test_success_without_readback_is_failed / test_blocked_is_visible_and_sender_not_called / test_blocked_return_shape_is_blocked_not_failed / test_failed_is_visible / test_delivered_keeps_operation_id_and_message_id / test_audit_records_one_line_per_state / test_delegated_guard_writes_no_extra_push_audit——与卡片硬律逐条对应 |
+| L-028 业务拍板闭环 | IMPL-GATE | **IMPL-GATE 确认** | pr-agent `tools/pr_intel/weekly_sync_monday.py` L2-4（P0-2 修复 2026-08-29；launchd com.momcozy.pr-weekly-sync 周一 09:30）；L26-33 四步链：PMO/多维表格同步/sync_pull.py → apply_business_confirms.py --apply → w1_pitch_pull.py（P2-2）→ sync_core_messages.py（Ticket 08，**自带拒写闸门：拉空/表被删/翻页未完成一律不写**，失败不影响前步产物）；L50-59 legacy 直发 env 开关关闭、dispatcher 09:30 统一发送 | test_business_confirm_archive.py / test_sync_core_messages.py / test_confirmed_push_routing.py |
+| L-029 P0 四段门 | IMPL-GATE | **IMPL-PART 降级** | `skills-active/close-p0-fixes-with-gated-waves-c5605bd2/` 实测**仅含 SKILL.md**（无门禁脚本/负例测试/回执实物）；pr-agent tools 搜 model_receipt/reviewer_registry 无命中。四段门进入/退出条件在本机无专属强制代码；负例 fail-closed 同源纪律的代码实体在 SI audit.py（属 L-010 证据链） | 无专属测试；SOP 在役 |
+| L-031 多 Agent 完成判定 | IMPL-GATE | **IMPL-GATE 确认** | 技能实体 `any2skills/skills/coordinate-agent-work-and-verification/` + 发布门禁工作流 `pipeline/curation/workflows/coordinate-agent-work-and-verification.json` + registry/task-skill-suite.v1.json。消费侧代码：operation_receipt delivered 须回读证据（独立证据通道，test_produced_is_not_delivered）；SI audit.py 独立审计 fail-closed（L-009/W5a 锚点） | 发布工作流 JSON + 消费侧 test_operation_receipt / SI 审计测试族。注：八步设计清单为 SOP，「验证器批准完成」子机制有消费侧代码+测试 |
+| L-032 边界安全防线 | IMPL-GATE | **IMPL-GATE 确认** | pr-agent `tools/pr_intel/audit_guardrails.py`：Pi 风格反射预检（L2-12：纯正则 <10ms 零 LLM 开销，实测过滤 70%+）；**三路分流 DIRECT_HIT/PASS/NEED_LLM**（L44 fast_audit_pass）；CRITICAL_REDLINE_PATTERNS L20-26（CPSC/FDA 召回/起火/窒息/集体诉讼→直锁一级舆情不等 LLM）；BENIGN_PASS L29-34 与 SUSPICIOUS_NEGATIVE L37-41——**「应拒绝/应放行」双向评估的代码实体**。发布工作流 define-agent-boundaries-and-safeguards.json | test_audit_harness_suite.py 引用 fast_audit_pass。注：八步全套为 SOP，执行层护栏+双向分流有代码实体 |
+| L-033 工具接口设计 | IMPL-GATE | **IMPL-GATE 确认** | 发布工作流 design-agent-tools.json + 技能实体。消费侧：bot_kb.py L4 意图路由切片注入（不建向量库）+ caliber 动态提取（L-040 锚点）；capability_playbook.yml 登记已知局限（changelog 不进上下文）=「显式边界/禁止静默截断」纪律的登记实体 | test_caliber_intent_injects_*（L-040 同源）+ 发布工作流 JSON |
+| L-035 指令补丁自进化 | IMPL-GATE | **IMPL-GATE 确认** | 发布工作流 update-agent-instructions.json + 技能实体；`pipeline/freeze-outputs.mjs`（输出冻结=版本回滚点）+ curation/book-*.book-receipt.json（来源回执）+ registry 登记。运行时修订纪律载 kb/AGENTS.md（SOP）：候选教训只在失败/纠正/测试失败后写入、未批准不得提升长期记忆 | 发布管线实物（freeze/receipt/registry）。范围注记：来源/冻结/审查在发布管线层有代码实物；运行时最小 diff 修订为 SOP 纪律，无运行时强制代码 |
+| L-039 多群推送双闸门 | IMPL-GATE | **IMPL-GATE 确认** | 双闸门实物 `config/push_policy.json` + `config/group_profiles.yml`；`tools/pr_intel/push_dispatcher.py` 统一派发 | test_group_push_phase0.py / test_dispatcher_health.py / test_confirmed_push_routing.py：test_kill_switch_still_blocks_all_routed_messages / test_explicit_dry_run_digest_never_sends / test_enable_gates_and_p0_destinations_are_unchanged / test_weekly_runner_generates_html_but_does_not_push |
+
+### W5c 发现登记
+1. **operation_receipt 四态测试与卡片硬律逐条对应**——本机「produced≠delivered」doctrine 的最完整代码+测试闭环，可作新增代码级卡的范式源。
+2. **audit_guardrails 三路分流**是「双向评估+执行层护栏」的独立范式（毫秒级反射预检，70%+ 过滤实测），候选新增代码级卡。
+3. **weekly_sync 拒写闸门**（拉空/表被删/翻页未完成一律不写）是 fail-closed 在同步链的又一实体，与 SI comment_coverage 同源。
+4. **技能型能力证据态口径统一**：经 any2skills 发布管线（工作流 JSON+receipt+registry 实物）者维持 IMPL-GATE 并注记代码覆盖范围；裸 SOP（仅 SKILL.md，无门禁实物）降 IMPL-PART——L-029 适用后者。
+
 ### 进度
 - W5a：7 卡（4 确认 / 3 降级）✅ commit b3c5173。
-- W5b：7 卡（6 确认 / 1 降级）✅。累计 14/33。
-- 待办：W5c pr-agent 治理（L-025/028/029/031/032/033/035/039）、W5d Echo/meltwater（L-008/020/021）、W5e any2skills/D10（L-012/030/034/036/037）、W5f 校准汇总+新增代码卡+INDEX 重建+终扫。
+- W5b：7 卡（6 确认 / 1 降级）✅ commit db65e93。
+- W5c：8 卡（7 确认 / 1 降级）✅。累计 22/33。
+- 待办：W5d Echo/meltwater（L-008/020/021）、W5e any2skills/D10（L-012/030/034/036/037）、**补分配 L-026/027/038**、W5f 校准汇总+新增代码卡+INDEX 重建+终扫。

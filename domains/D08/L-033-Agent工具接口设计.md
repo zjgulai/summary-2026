@@ -35,3 +35,11 @@ Agent 频繁选错工具、传错参数、被静默截断误导，根因多在�
 ## 复用条件
 
 任何 MCP/工具/能力市场接口设计与评审；描述四要素+显式截断+参数透明可作为 lint 清单逐条机检。
+
+## 代码级证据（W5c 深潜，2027-01-01）
+
+- **发布门禁实物**：技能实体 `any2skills/skills/design-agent-tools/` + 工作流 `pipeline/curation/workflows/design-agent-tools.json`。
+- **消费侧代码（意图路由与描述纪律）**：pr-agent `bot_kb.py` L4 设计声明「不建向量库；kb 资产按意图路由切片注入；口径动态提取不硬编码」——工具/知识接口按使用场景组织而非按存储结构倾倒。
+- **显式边界登记**：`capability_playbook.yml` 登记已知局限（caliber_summary 只取 2.x 节、changelog 结构性不进上下文）——「注明省略了什么」纪律的登记实体，变更历史问答须走检索而非注入。
+- **门禁测试**：test_caliber_intent_injects_*（L-040 同源）钉住注入行为与边界。
+- **校准**：IMPL-GATE 确认（描述四要素 lint 清单为 SOP；路由/动态注入/边界登记有代码实体）。详见 `ledger/w5-code-audit.md`。
