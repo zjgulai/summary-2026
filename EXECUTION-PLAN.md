@@ -217,3 +217,38 @@
 
 - 应用户要求生成 `HANDOFF-PROMPT.md`：另一台本地电脑从 W10 断点续作的完整执行提示词（框架原则／仓库基线 036134b／新机环境适配／跨机职责边界／W10–W13 计划／未决漂移清单／验收门／用户偏好／最小引导语）。目标仓库不变。
 - 边界：备份线与「备份完成对账监控」定时任务、Mac-mini-bound 代码级复核项（verify_daily_run.py 漂移/anb-reusable 查找）保持源主机绑定，不随交接迁移；飞书未读节机器无关可在新机续读。
+## 十、Wave 10–13｜MacBook Pro 626 跨机续作（2027-01-01 追加）
+
+执行机：lute的MacBook Pro (626)，`$HOME=/Users/lute`（与源主机同用户名，路径直接映射）。依据 HANDOFF-PROMPT.md 从 W10 断点续作；备份线与 Mac-mini-bound 代码复核项保持源主机绑定。
+
+### Wave 10｜本机全量盘点
+
+- 适配 `scripts/build_w10_inventory.py`（扫描 Project/Desktop/Documents/Downloads，mtime 2026 或文件名 2026 锚点；敏感目录与敏感文件名跳过；按文件名+size 与 Mac mini 台账比对）与 `build_w10_skills_inventory.py`（~/.agents/skills＋~/.claude/skills 逐目录，SKILL.md sha256 前 8 位与 541 台账同口径）。
+- 产出 `ledger/w10-macbook-inventory.csv`（2028 行，A195/B85/C1748；与 Mac mini 同件 105）与 `ledger/w10-agents-skills-inventory.csv`（2583 行：字节级镜像 333／同名版本漂移 59／p2s 生成式技能语料净新增 1226（1317 卡带 implementation.py 标本，文件头自注「恢复自 paper2skills 语料 vault、未经交叉核对」→整簇登记不逐卡建卡）／非 p2s 净新增 965／~/.claude/skills 净新增 44）。
+- Nowledge 本机实例只读盘点：81 记忆/109 会话/729 实体/7 社区，全部 2026-11-03。
+- 台账 `ledger/w10-macbook-inventory.md`；commit e39ca78。
+
+### Wave 11｜技能/记忆/飞书缺口分析
+
+- `~/.claude/skills` 44 项净新增精读：ch-00..12 思维模型库（13 章，W12 精确计数 2288 模型，四段式 schema＋渐进式加载）＋mind-router 2.0（五态互斥状态机＋23 条策展路由＋4 类安全熔断）＋arena-01..12（12 场景×3 对立透镜并行 subagent 对抗）＋chain 5 条 Agent 流。
+- Nowledge 81 记忆主题聚类：Sage×DSH 接入架构决策簇（约 20 条）为净新增，与既有 65 卡零重叠；DR-T7 七道门禁/Worker 边界/Staleness 级联所锚代码（app/evaluation、followups.py、staleness.py）本机不存在→Mac-mini-bound，不建卡。
+- 飞书 W8 未读节跨机全读完（lark-cli --as user）：Echo PRD §0/§4.4/§5/§8、分层规格 L1–L6 正文、Vicky 一页看懂/A1/A2/A5。
+- 本机 A 级项目判定：experience-handbook、DTC-Agent、Desktop/坑 两份复盘、Desktop/文档 三份 Sage 架构文档。
+- 台账 `ledger/w11-gap-analysis.md`；commit b0ff017。
+
+### Wave 12｜净新增精读＋代码级核验
+
+- 新增 7 卡：S-22 思维模型工具箱（IMPL-PART，2288 模型精确计数＋mind-router 全文锚定）／S-23 Sage×DSH 接入决策（SPEC-ONLY，代码源 Mac-mini-bound）／S-24 经验蒸馏双门（IMPL-PART，verify_handbook.py 六道门禁 :14/:27/:43/:49/:61/:76 本机实跑 exit=0）／S-25 DTC 大营销体系（SPEC-ONLY，纯方案）／L-046 Echo 六层 31 条合同（D07，IMPL-PART，飞书正文实物＋实现锚点 Mac-mini-bound）／L-047 机器可读决策账本（D07，IMPL-PART，ADR 正文实物＋门禁代码 Mac-mini-bound）／L-048 侧边栏挂载竞态黑屏复盘（D10，IMPL-PART，复盘实物＋sidebar-entry-core.ts Mac-mini-bound）。
+- 增补 S-19（§0/§4.4 CON-01..09/§5/§8）与 S-20（A1/A2/一页看懂/A5＋飞书同步两要领）。
+- 诚实修正：W11 模型数 2196→2288（口算误）；L-047 归域 D10→D07（核心为读正文的独立复核门禁）；L-048 与 L-036 为同产品不同根因两起事故不合并。
+- 台账 `ledger/w12-deepread-code-audit.md`；commit cf8eb95。
+
+### Wave 13｜治理收口
+
+- 根 README 计数/证据态分布/十域表更新；wiki/timeline 增补跨机续作段；本节与完成记录；HANDOFF-PROMPT.md 基线更新至本波提交；validate PASS；白名单 add→commit→push→gh 核验。
+
+### Wave 10–13 完成记录（2027-01-01）
+
+- 仓库终态：**48 域卡（IMPL-GATE 27／IMPL-PART 15／SPEC-ONLY 3／DESIGN 3）＋24 供给卡（IMPL-GATE 6／IMPL-PART 8／SPEC-ONLY 10）**，INDEX/llms.txt 同步。
+- 跨机边界维持：数据湖 Google Drive 备份与「备份完成对账监控」定时任务绑定 Mac mini；本机未重启备份、未创建重复监控。
+- Mac-mini-bound 挂起项（不降级既有卡）：Echo verify_daily_run.py 漂移、anb-reusable 查找、Run 契约字段漂移、DR-T7 门禁代码、Magpie-Horch decisions.json/adr-agent-records 门禁、sidebar-entry-core.ts、S-20 eval_history 复验。

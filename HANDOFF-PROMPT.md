@@ -6,7 +6,7 @@
 
 你是唯一用户可见的主 Agent。总任务：对**当前本地电脑**全目录 2026 年成果，按 Sage-Native-soul 六仓生态十域框架（D01–D10）**宁缺毋滥**萃取到 `summary_2026` 本地克隆，并 commit push 到目标仓库；同时做 LLM Wiki 知识库沉淀（同一生态原则）。
 
-**这是断点续传，不是重启**：仓库已在源主机「lute的Mac mini」完成 W0–W9（main=`036134b`）。你的工作是继承基线、盘点新机净新增、补齐未决项，绝不推倒重来、绝不重复建卡。
+**这是断点续传，不是重启**：仓库已在源主机「lute的Mac mini」完成 W0–W9，并在「lute的MacBook Pro (626)」完成 W10–W13 跨机续作（基线见 §2）。任何后续机器续作均须继承基线、只取净新增，绝不推倒重来、绝不重复建卡。
 
 ## 1. 权威框架与原则（不可协商）
 
@@ -19,10 +19,10 @@
 
 ## 2. 仓库现状（断点基线，2027-01-01）
 
-- main=`036134b`；近期提交链 `944e630`(W6)→`f190c8d`(W7)→`8d2747b`(W8)→`036134b`(W9)；GitHub 账号 zjgulai。
-- **45 张能力卡**（D01–D10；证据态 IMPL-GATE 27／IMPL-PART 12／SPEC-ONLY 3／DESIGN 3）＋**20 张供给卡**（S-01..08、S-10..21；S-09 已撤销；SPEC-ONLY 5／IMPL-PART 14／IMPL-GATE 1）。
-- validate PASS（91 md／65 卡）；INDEX 45+20；llms.txt 同步。
-- 结构：`domains/D01..D10/`（L-xxx 卡＋域 README）、`supply/`（S-xx 卡＋README）、`wiki/`（glossary＋timeline-2026）、`ledger/`（inventory.csv 17610 行／skills-inventory.csv 209／feishu-inventory.csv 111／claude-skills-inventory.csv 541／nowledge-inventory.csv 82／grading.md／w2..w9 波次台账）、`scripts/`（build_inventory／build_skills_inventory／build_claude_skills_inventory／build_index／validate_repo）、CHARTER／EXECUTION-PLAN／README／INDEX／llms.txt。
+- W13 收口后 main 以 `gh api repos/zjgulai/summary-2026/commits/main --jq '.sha[0:7]'` 实时值为准；提交链：`944e630`(W6)→`f190c8d`(W7)→`8d2747b`(W8)→`036134b`(W9)→`f8edd26`(HANDOFF)→`e39ca78`(W10)→`b0ff017`(W11)→`cf8eb95`(W12)→W13 收口提交；GitHub 账号 zjgulai。
+- **48 张能力卡**（D01–D10；证据态 IMPL-GATE 27／IMPL-PART 15／SPEC-ONLY 3／DESIGN 3）＋**24 张供给卡**（S-01..08、S-10..25；S-09 已撤销；IMPL-GATE 6／IMPL-PART 8／SPEC-ONLY 10）。
+- validate PASS（INDEX 48+24；llms.txt 同步；md/卡计数以 validate 输出为准）。
+- 结构：`domains/D01..D10/`（L-xxx 卡＋域 README）、`supply/`（S-xx 卡＋README）、`wiki/`（glossary＋timeline-2026）、`ledger/`（inventory.csv 17610 行／skills-inventory.csv 209／feishu-inventory.csv 111／claude-skills-inventory.csv 541／nowledge-inventory.csv 82／w10-macbook-inventory.csv 2028／w10-agents-skills-inventory.csv 2583／grading.md／w2..w12 波次台账）、`scripts/`（build_inventory／build_skills_inventory／build_claude_skills_inventory／build_w10_inventory／build_w10_skills_inventory／build_index／validate_repo）、CHARTER／EXECUTION-PLAN／README／INDEX／llms.txt。
 - **波次史**：W0 基座防泄漏→W1 全量盘点分级→W2 四批萃取→W3 LLM Wiki→W4 治理收口 push→W5 代码级深潜（33 卡逐一锚定，26 确认/7 降级，新增 L-043）→W6 飞书补充（owner 维度 123 对象/5 份精读/S-13..16）→W7 ~/.claude/skills 541 项缺口（123 项字节级镜像去重/18 对漂移/S-17..18）→W8 飞书续读（Echo PRD＋分层规格→S-19；Vicky v1.5→S-20；AD-KB 裁决台→S-13 增补）→W9 Nowledge Mem（9553 记忆/523 会话/62 成果盘点；SOP v2.0＋ADR-0118＋双 Agent 代码门禁→S-21；净新增 L-044/L-045＋L-013 增补）。
 
 ## 3. 新机环境适配（第一步必做）
@@ -40,7 +40,7 @@
 - **飞书源跨机可达**（lark-cli＋租户 momcozy-in.feishu.cn 登录态）：W8 未读节可在本机继续（见 §6）。
 - **Nowledge Mem 数据按机本地**：若本机装有该 app，用 nmem CLI 盘点本机实例，与 W9 台账（Mac mini 实例）按内容/哈希去重，只萃取净新增；记忆/会话正文零 dump。
 
-## 5. 执行方案（W10+，编号波次、断点续传、确认后推进）
+## 5. 执行方案（W10–W13 已于 MacBook Pro 626 完成，见 EXECUTION-PLAN §十；保留作后续机器续作范本）
 
 - **W10 本机全量盘点**：复用/适配 `scripts/build_inventory.py` 扫描本机 2026 成果（mtime/ctime＋文件名日期锚点双口径；排除数据/依赖/临时目录）；与 `ledger/inventory.csv` 做路径映射＋sha256 去重（参照 W7 镜像检测法：字节级相同＝部署镜像仅登记）；产出本机盘点 CSV＋缺口清单；A/B/C 三级分级（A 直接萃取/B 提炼后萃取/C 不萃取记原因）。
 - **W11 技能/记忆/飞书缺口**：本机 `~/.claude/skills`（若有）与 209+541 台账哈希去重；Nowledge Mem（若有）与 W9 去重；飞书 owner 维度盘点与 111 项台账比对，只处理净新增对象（敏感排除规则沿用 W6）。
@@ -67,5 +67,5 @@
 ## 9. 引导语（新机上最小启动指令，可直接粘贴）
 
 ```text
-克隆 https://github.com/zjgulai/summary-2026 到本地，完整阅读 HANDOFF-PROMPT.md、CHARTER.md、EXECUTION-PLAN.md 与 ledger/w5..w9 台账，严格按 HANDOFF-PROMPT.md 从 W10 断点续作，目标仓库不变。先完成环境适配与基线 validate，输出本机资产「有/无」清单和 W10 执行计划，等我确认后再推进。备份线与代码级复核项仍绑定 Mac mini，不要在本机重启备份或伪造源主机证据。
+克隆 https://github.com/zjgulai/summary-2026 到本地，完整阅读 HANDOFF-PROMPT.md、CHARTER.md、EXECUTION-PLAN.md（含 §十 W10–W13 完成记录）与 ledger/w5..w12 台账，以仓库当前 main 为基线，只盘点本机相对台账的净新增（W10 盘点→W11 缺口→W12 精读与代码级核验→W13 收口），目标仓库不变。先完成环境适配与基线 validate，输出本机资产「有/无」清单和执行计划，等我确认后再推进。备份线与代码级复核项仍绑定 Mac mini，不要在本机重启备份或伪造源主机证据。
 ```
