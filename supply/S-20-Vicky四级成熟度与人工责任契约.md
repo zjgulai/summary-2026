@@ -64,3 +64,14 @@ W8 未读节本轮补齐（一页看懂/A1/A2/A5）：
 - **A5 发布记录 v1.0→v1.5**：v1.2（10-09）工作台状态改真＋澄清 workbench=0.00 是问答得分非页面可用性（核实 rg "<Route" web/src/App.tsx 15 条、生产 curl /api/content/drafts→404）；v1.3（10-11）TP11 草稿接口 A 路线随生产 5a00d1f 上线，维持 partial 不升 stable；v1.4/v1.5（11-13）本地更新未重跑 199 问验收、#76 全量未绿、不升 stable。
 - **飞书同步两条操作要领（可复用）**：①bot 身份对该文档无权限（3380004），必须 `--as user`；②`docs +update --command overwrite` 会把文档标题重置，覆盖后须补 `drive +update-title`。v1.2 当日两次同步 revision 8→15→23，回读 113 标题无截断、无 comments sidecar（无损覆盖）。
 - 证据态维持 **SPEC-ONLY**：A1/A2 为手册文档级映射，本机无代码门禁；生产 curl/rg 核实记录转引自手册 A5（Mac-mini-bound）。
+
+
+## W21 补读增补（2027-01-01，MacBook Air，飞书续读：第三篇 三条配合路径 ＋ 附录 A1–A3）
+
+来源：Vicky 图谱 https://momcozy-in.feishu.cn/wiki/ZRWxwg6RfiCwswkW1KccNiAlnB1。
+
+- **三条端到端接力路径**（风险识别与处置／Pitch 准备与跟进／内容产出）：每条路径用「步骤｜执行者｜工具｜结果落点」四列表出；落点只有三类——Vicky 回复（临时上下文）／工作台只读／本地台账；**正式表与对外发送永远是人工步骤**。
+- **写能力落点表（A2）**：5 个写能力（站会办结、Pitch 草稿、跟进归档、结果评估、结果沉淀）全部 live，但落点均为本地台账，不回写多维表格；TP11 为首版只读；report-editor 已实现未路由。
+- **能力 ID 与技能映射（A1）**：7 个能力 ID 各映射到一组技能，成熟度 partial 2 个、usable_with_review 5 个。
+- **成熟度适用条件**：stable 要求 14 天内至少 2 次真实成功且问答类别得分不低于 0.70；低分能力列表明示 standup／pitch／workbench／data 四类与各自风险。
+- 证据态维持 **SPEC-ONLY**（文档级映射，本机无代码门禁）。

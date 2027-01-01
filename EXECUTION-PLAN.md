@@ -305,3 +305,15 @@
 - 建卡：L-058 品牌资产确定性对账器（D06，IMPL-GATE，3 用例通过）、L-059 接单幂等池（D08，IMPL-PART：幂等断言通过，同文件时延断言在本机失败）。
 - 不建卡：多透镜编排（仅测试）、SubAgent 委派三原则、三层反馈分层、Agent=Model+Harness 选型（仅记忆/文档）。
 - 台账：`ledger/w20-air-nowledge-distill.md`。
+
+### Wave 21｜飞书未读节收口（MacBook Air）
+
+- 以 `lark-cli` 用户身份读取 Echo PRD 附录 B、分层规格 §1–§6、Vicky 图谱剩余各篇；S-19/S-20 增补，新建 S-26 需求补全八段式与验收反作弊口径（SPEC-ONLY）。
+- 仓库终态：59 域卡（IMPL-GATE 36／IMPL-PART 17／SPEC-ONLY 3／DESIGN 3）＋25 供给卡（SPEC-ONLY 11／IMPL-PART 8／IMPL-GATE 6）。台账：`ledger/w21-air-feishu-closeout.md`。
+- HANDOFF §6 飞书未读节清零；Mac-mini-bound 项与备份线仍绑定 Mac mini。
+
+### Wave 16–21 完成记录（2027-01-01，第三机停用前）
+
+- 提交链：d8c31d8（W16）→ e7f37f8（W17）→ a578c25（W18）→ 88b4af8（W19）→ 01ddad8（W20）→ W21 收口提交。
+- 新增 9 张域卡（L-051..L-059）与 1 张供给卡（S-26）；Nowledge 本机实例、媒体与数据资产、技能目录均已盘点并蒸馏；飞书未读节清零。
+- 本机停用前无未推送产物；本机未重启备份、未创建重复监控。

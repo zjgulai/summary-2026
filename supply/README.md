@@ -48,6 +48,7 @@
 | S-23 | Sage×DSH 接入决策：单一所有权/版本准入/只读基线冻结 | 本机 Nowledge 记忆＋Desktop/文档三份架构 HTML（W12） |
 | S-24 | 经验蒸馏双门＋手册六道验证门禁（实跑 PASS） | 本机 Project/experience-handbook（W12） |
 | S-25 | DTC 大营销体系：19 仓萃取×五模块 MECE×共用底座 | 本机 Project/DTC-Agent（W12） |
+| S-26 | 需求补全八段式＋验收反作弊口径（每条需求自带「不做」） | 飞书 Echo PRD 附录 B（W21） |
 
 ## 飞书业务侧供给（W6 追加）
 

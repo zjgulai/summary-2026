@@ -95,6 +95,7 @@
 - [S-23 Sage×DSH 接入架构决策簇：单一所有权、版本准入与只读基线冻结](supply/S-23-SageDSH接入决策单一所有权与基线冻结.md): SPEC-ONLY
 - [S-24 会话经验蒸馏方法论：证据门＋双模型复现门＋手册六道验证门禁](supply/S-24-经验蒸馏双门与手册验证门禁.md): IMPL-PART
 - [S-25 DTC 大营销 AI 数字化体系：19 仓萃取×五模块 MECE×共用底座落地法](supply/S-25-DTC大营销体系萃取与落地编排.md): SPEC-ONLY
+- [S-26 需求补全八段式与验收反作弊口径（每条需求自带「不做」与可复算验收）](supply/S-26-需求补全八段式与验收反作弊口径.md): SPEC-ONLY
 
 ## 域综述
 - [D01](domains/D01/README.md)
