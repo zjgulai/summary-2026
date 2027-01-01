@@ -40,3 +40,10 @@ source:
 ## 复用条件
 
 任何社区舆情/VOC 监测：五原则+Run 契约可直接移植；「来源通道可区分」与「缺失保持 null」是防数据造假的底线。
+
+## 代码级证据（W5d 深潜，2027-01-01）
+
+- **证据先行数据模型**：`Echo-Agent/src/reddit_voc/models.py`——DailyCollectionSummary L10-12（run_id/status）、RawCapture L52-62（raw_capture_id/run_id/source_url/browser_status/http_status）、RedditThread L74-80、RedditComment L101-105：每条分析项回溯 run_id/raw_capture_id/source_url 落为类型化字段，不是文档约定。
+- **反造假测试族**（契约原则 4「缺失保持 null、不得发明」的直接门禁）：test_competitor_fallback_never_invents_a_quote / test_rnd_fallback_never_invents_a_quote / test_missing_timestamps_are_not_fabricated / test_missing_comment_ids_are_not_ingested_or_counted / test_missing_post_ids_are_not_ingested / test_comment_coverage_does_not_mark_missing_replies_as_full / test_best_evidence_sentence_returns_source_text_or_none / test_browser_json_thread_parser_preserves_evidence_and_coverage。
+- **漂移注记**：Run 对象契约的 run_type/collection_methods 字段在当前 src/webapp/scripts 无同名命中——契约初版（2026-07-07，draft）经 ADR-001/002/004 演进，运行摘要由 DailyCollectionSummary 承载；字段级实现如实注记，不外推。
+- **校准**：IMPL-GATE 确认（五原则核心有数据模型+测试族）。详见 `ledger/w5-code-audit.md`。

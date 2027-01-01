@@ -62,8 +62,21 @@
 3. **weekly_sync 拒写闸门**（拉空/表被删/翻页未完成一律不写）是 fail-closed 在同步链的又一实体，与 SI comment_coverage 同源。
 4. **技能型能力证据态口径统一**：经 any2skills 发布管线（工作流 JSON+receipt+registry 实物）者维持 IMPL-GATE 并注记代码覆盖范围；裸 SOP（仅 SKILL.md，无门禁实物）降 IMPL-PART——L-029 适用后者。
 
+## W5d — Echo/meltwater/评测（3 卡，2027-01-01 完成）
+
+| 卡 | 原态 | 校准态 | 实现代码锚点 | 门禁测试实物 |
+|---|---|---|---|---|
+| L-008 裸模型vs知识库评测 | IMPL-GATE | **IMPL-PART 降级** | 报告实物在案：`/Users/lute/Desktop/裸模型vs知识库_评测对照报告_20260923.html`（自包含、模型身份经留痕核实）。**但审查链 kb-content-review（P0→规则→L6→L0、引用契约丢弃/拒答）在本机无常驻实体**：不在 skills-inventory.csv（209 项）、不在 ~/.agents/skills、kb 项目内无 rules.jsonl/content_review 代码——该技能属 DSH 平台侧，超出本机证据边界。单变量对照范式为一次性实验方法论+报告，无门禁代码/测试 | 无本机测试；报告可逐条复核但非强制门禁 |
+| L-020 RedditVOC 契约 | IMPL-GATE | **IMPL-GATE 确认** | Echo `src/reddit_voc/models.py`：DailyCollectionSummary L10-12（run_id/status）、RawCapture L52-62（raw_capture_id/run_id/source_url/browser_status/http_status）、RedditThread L74-80、RedditComment L101-105——证据先行五原则落为类型化数据模型。**漂移注记**：Run 契约的 run_type/collection_methods 字段在当前 src/webapp/scripts 无同名命中（契约初版 draft 经 ADR-001/002/004 演进，字段级实现以 DailyCollectionSummary 承载） | **反造假测试族**：test_competitor_fallback_never_invents_a_quote / test_rnd_fallback_never_invents_a_quote / test_missing_timestamps_are_not_fabricated / test_missing_comment_ids_are_not_ingested_or_counted / test_missing_post_ids_are_not_ingested / test_comment_coverage_does_not_mark_missing_replies_as_full / test_best_evidence_sentence_returns_source_text_or_none / test_browser_json_thread_parser_preserves_evidence_and_coverage |
+| L-021 Meltwater 守恒验收 | IMPL-GATE | **IMPL-GATE 确认** | meltwater `src/meltwater_excel/identity.py`：document_key L21（meltwater:percent-encoded）；source_artifact_id L25-28（**SHA256_HEX fullmatch 强制，非法即拒**）；version_id L31-34（payload hash）；stable_occurrence_id L37（export 优先回退 artifact+row）。守恒等式（617,126=511,980+46,161−2）载验收文档可复算；build_core/staging/marts 为实现链 | test_identity.py：test_document_and_version_keys_are_provider_namespaced / test_source_artifact_id_requires_a_sha256_digest / test_stable_occurrence_prefers_export_and_never_depends_on_source_alias / test_stable_occurrence_falls_back_to_artifact_identity / test_identity_rejects_empty_document_and_negative_row；另有 test_build_core / test_canonical / test_staging |
+
+### W5d 发现登记
+1. **L-008 证据边界漂移**：卡片机制载体（kb-content-review）属 DSH 平台侧技能，本机无实体——报告实物成立但强制机制不在本机证据边界内，降 IMPL-PART。
+2. **Echo 反造假测试族**是「缺失保持 null、不得发明」doctrine 的最直接测试实体（never_invents/not_fabricated/not_ingested 命名即契约），与 SI linkage not_applicable、comment_coverage fail-closed 跨项目同源。
+3. **meltwater identity 硬门**：sha256 格式非法即拒（fullmatch），主键规则不是约定而是异常——与 operation_receipt delivered 硬门同范式。
+4. Echo Run 契约字段漂移如实注记，不外推。
+
 ### 进度
-- W5a：7 卡（4 确认 / 3 降级）✅ commit b3c5173。
-- W5b：7 卡（6 确认 / 1 降级）✅ commit db65e93。
-- W5c：8 卡（7 确认 / 1 降级）✅。累计 22/33。
-- 待办：W5d Echo/meltwater（L-008/020/021）、W5e any2skills/D10（L-012/030/034/036/037）、**补分配 L-026/027/038**、W5f 校准汇总+新增代码卡+INDEX 重建+终扫。
+- W5a：7 卡（4 确认 / 3 降级）✅ b3c5173；W5b：7 卡（6 确认 / 1 降级）✅ db65e93；W5c：8 卡（7 确认 / 1 降级）✅ 2be498e；W5d：3 卡（2 确认 / 1 降级）✅。累计 25/33。
+- **L-026/027/038 并入 W5e**（any2skills/D10 + 跨项目集群，共 8 卡：L-012/026/027/030/034/036/037/038）。
+- 待办：W5e 8 卡、W5f 校准汇总+新增代码卡+INDEX 重建+终扫。

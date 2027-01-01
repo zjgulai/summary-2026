@@ -38,3 +38,10 @@ VOC 数据既来自 API 也来自已登录后台下载的标准 49 列 Excel，�
 ## 复用条件
 
 任何多通道数据整合：守恒等式+哈希主键+噪声隔离+数据/生产双门禁四件套可直接移植；「重叠按业务主键复算」是防重复计数的关键。
+
+## 代码级证据（W5d 深潜，2027-01-01）
+
+- **主键规则实体**：`meltwater/src/meltwater_excel/identity.py`——`document_key` L21（meltwater:percent-encoded id）；`source_artifact_id` L25-28（**SHA256_HEX fullmatch 强制校验，非法即拒**——主键规则不是约定而是异常）；`version_id` L31-34（payload hash）；`stable_occurrence_id` L37（export 维度优先，无 export 回退 artifact+row）。
+- **实现链**：`src/meltwater_excel/build_core.py` / `staging.py` / `marts.py`（Raw→Canonical→Mart 分层）；守恒等式（617,126 = 511,980 + 46,161 − 2）载 `docs/production/2026-08-09-…acceptance.md` 可逐行复算。
+- **门禁测试**：`tests/test_identity.py`：test_document_and_version_keys_are_provider_namespaced / test_source_artifact_id_requires_a_sha256_digest / test_stable_occurrence_prefers_export_and_never_depends_on_source_alias / test_stable_occurrence_falls_back_to_artifact_identity / test_identity_rejects_empty_document_and_negative_row；另有 test_build_core.py / test_canonical.py / test_staging.py。
+- **校准**：IMPL-GATE 确认。详见 `ledger/w5-code-audit.md`。
