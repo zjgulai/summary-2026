@@ -1,6 +1,6 @@
 # INDEX｜全站索引
 
-> 原子能力卡 57 张 · 供给卡 24 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
+> 原子能力卡 59 张 · 供给卡 24 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
 
 ## 原子能力卡（domains/）
 
@@ -30,6 +30,7 @@
 | L-024 | 舆情边界与口径隔离（sentinel 独立子包） | D06 | IMPL-PART | [domains/D06/L-024-舆情边界口径隔离.md](domains/D06/L-024-舆情边界口径隔离.md) |
 | L-026 | 记忆三层所有权与五层存储模型（M0–M4） | D06 | IMPL-PART | [domains/D06/L-026-记忆所有权分层.md](domains/D06/L-026-记忆所有权分层.md) |
 | L-040 | 口径唯一真源与动态注入（decision registry） | D06 | IMPL-GATE | [domains/D06/L-040-口径唯一真源.md](domains/D06/L-040-口径唯一真源.md) |
+| L-058 | 品牌资产确定性对账器：用本地词典与编辑距离兜住多模态模型稀释掉的微观错印 | D06 | IMPL-GATE | [domains/D06/L-058-品牌资产确定性对账器.md](domains/D06/L-058-品牌资产确定性对账器.md) |
 | L-001 | 证据分级与来源八字段标注 | D07 | IMPL-PART | [domains/D07/L-001-证据分级与来源八字段.md](domains/D07/L-001-证据分级与来源八字段.md) |
 | L-007 | 预注册留出集验证与未放行处置 | D07 | IMPL-GATE | [domains/D07/L-007-预注册留出集验证.md](domains/D07/L-007-预注册留出集验证.md) |
 | L-009 | 对抗性审计（只否定、只追问，绝不代产） | D07 | IMPL-GATE | [domains/D07/L-009-对抗性审计.md](domains/D07/L-009-对抗性审计.md) |
@@ -49,6 +50,7 @@
 | L-039 | 多群推送双闸门与分级套餐 | D08 | IMPL-GATE | [domains/D08/L-039-多群推送双闸门.md](domains/D08/L-039-多群推送双闸门.md) |
 | L-043 | 反射预检三路分流（毫秒级成本分级护栏） | D08 | IMPL-GATE | [domains/D08/L-043-反射预检三路分流.md](domains/D08/L-043-反射预检三路分流.md) |
 | L-057 | 长连接网关的未知事件处置：正常确认不回 500，遥测异常不得改写应答 | D08 | IMPL-GATE | [domains/D08/L-057-未知事件正常确认与遥测不改应答.md](domains/D08/L-057-未知事件正常确认与遥测不改应答.md) |
+| L-059 | 接单幂等池：有界 TTL 去重、队列满可重试、去重命中可计数 | D08 | IMPL-PART | [domains/D08/L-059-接单幂等池.md](domains/D08/L-059-接单幂等池.md) |
 | L-008 | 裸模型 vs 知识库评测对照范式（单变量对比） | D09 | IMPL-PART | [domains/D09/L-008-裸模型vs知识库评测范式.md](domains/D09/L-008-裸模型vs知识库评测范式.md) |
 | L-011 | 数据新鲜度 parity 审计与指针诚实化 | D09 | IMPL-GATE | [domains/D09/L-011-数据新鲜度parity审计.md](domains/D09/L-011-数据新鲜度parity审计.md) |
 | L-018 | 同标签匹配对照归因（双冻结闸门） | D09 | IMPL-PART | [domains/D09/L-018-匹配对照归因.md](domains/D09/L-018-匹配对照归因.md) |

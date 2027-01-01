@@ -298,3 +298,10 @@
 - 4 类「未及精读」候选逐一精读到代码级：建卡 L-056 装饰性动作回执纪律（D09）、L-057 未知事件正常确认（D08），均 IMPL-GATE 且本机实跑通过；FastGPT 部署校验脚本增补到 L-037；FastGPT 隔离研究与视频工作流规范按纪律只登记。
 - 仓库终态：57 域卡（IMPL-GATE 35／IMPL-PART 16／SPEC-ONLY 3／DESIGN 3）＋24 供给卡。台账：`ledger/w19-air-pending-closeout.md`。
 - 剩余：飞书未读节（W20 候选）、Nowledge 线程主题式蒸馏。
+
+### Wave 20｜Nowledge 本机实例内容级蒸馏（MacBook Air 停用前）
+
+- 记忆 282 条逐条读取并按 8 个主题聚类；线程 397 条按来源/项目/标题归类（结论已被记忆提炼，不逐条精读）；敏感条目不细读不入仓。
+- 建卡：L-058 品牌资产确定性对账器（D06，IMPL-GATE，3 用例通过）、L-059 接单幂等池（D08，IMPL-PART：幂等断言通过，同文件时延断言在本机失败）。
+- 不建卡：多透镜编排（仅测试）、SubAgent 委派三原则、三层反馈分层、Agent=Model+Harness 选型（仅记忆/文档）。
+- 台账：`ledger/w20-air-nowledge-distill.md`。
