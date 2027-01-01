@@ -1,0 +1,83 @@
+kind,space,id,name_or_title,count_or_type_state,disposition
+community,,54,Radar 与 GEO 日报定时执行及验证口径,197,簇登记→映射见w9台账
+community,,74,2026-12-05 定时任务全量取消与 AI 日报停更,124,簇登记→映射见w9台账
+community,,52,媒体上线统计自动化取级与反爬兜底修复,114,簇登记→映射见w9台账
+community,,48,PRS-210 补采与单写模型判据,111,簇登记→映射见w9台账
+community,,98,工作树二进制密文与 octal 转义巡检盲区,88,簇登记→映射见w9台账
+community,,147,A 口径落盘与完整性核验,88,簇登记→映射见w9台账
+community,,313,s3sync 到 StarRocks 的 ODS 规则检查,81,簇登记→映射见w9台账
+community,,91,GEO 仓 CLI 入库与进程检查,78,簇登记→映射见w9台账
+community,,862,L1/L3监控与OpenMetadata服务连接,77,簇登记→映射见w9台账
+community,,296,约定数据规则、统计口径与可信度约束,75,簇登记→映射见w9台账
+community,,45,二期迭代、SI-Agent-TODO 与工作台能力建设,74,簇登记→映射见w9台账
+community,,344,初审无文字结论与动作反推,73,簇登记→映射见w9台账
+community,,17,Vicky PR 智能体的真源判据与品类洞察,73,簇登记→映射见w9台账
+community,,58,PRS-101 收口与第一波门禁验收,71,簇登记→映射见w9台账
+community,,55,Apify 账单冻结与 300 支重跑回执,71,簇登记→映射见w9台账
+community,,152,换 key 粘贴事故与 h_discovery 补跑链路,69,簇登记→映射见w9台账
+community,,103,launchctl enable、ProfileError 与早报链验证,69,簇登记→映射见w9台账
+community,,273,海外群舆情日报补发与零发送修复,68,簇登记→映射见w9台账
+community,,32,ADR-0145 入表守门人与核验入库收尾,65,簇登记→映射见w9台账
+community,,232,Tk早报链路未验证链接与拒绝落库,61,簇登记→映射见w9台账
+library,default,src_9342f8ad,我做出了软件工程最好的Skill.md,file/extracted,第三方帖C/真源文档B→见w9台账
+library,default,src_54651947,Post by @sandmrk on X.md,file/extracted,第三方帖C/真源文档B→见w9台账
+library,default,src_64600921,Post by @369Serena on X.md,file/extracted,第三方帖C/真源文档B→见w9台账
+library,default,src_a367e738,Post by @futufriends on X.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,default,src_fc8e1f81,Post by @Stargridcompass on X.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,default,src_62cb83ba,Post by @sundyme on X.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,default,src_a6f9f347,Post by @vista8 on X.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,default,src_c85cb371,Post by @thomaszhou_ on X.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,pr-agent,src_2571235e,奖项申报策略_SOP.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,pr-agent,src_f8b6d3e6,危机声明写作规范_SOP.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,pr-agent,src_4c4666b5,个性化Pitch模板_SOP.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,pr-agent,src_d1aab835,危机响应分级步骤_SOP.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,pr-agent,src_fb4d0383,PR_Agent产品能力图谱_上手说明_v1.1.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,pr-agent,src_cc89e0e7,LEARNINGS.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,pr-agent,src_4a132301,坑位库.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,pr-agent,src_7d5d2f4f,decision_registry.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_ada271c0,sop_judgment_executor.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_5cec69ed,sop_retro_to_asset.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_970e8f5a,sop_requirement_response.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_8d9a4172,sop_tk_brief.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_38f25fc4,decisions_2026_10.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_dfd9bb37,calibers_2026_10.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_699e3c68,kol_selection_criteria.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_751bef9b,content_idea_caliber.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_a79f0736,competitor_framework.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_a76d9c72,METRICS.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_acf8f5a2,SOCIAL_PLAYBOOK.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_bd6f930f,TREND_RADAR.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_48fc33d7,VOC_PLAYBOOK.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_5ca8c841,CONTENT_LIBRARY.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_5c3f5c16,MESSAGE_HOUSE.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_8c572bd5,BRAND_CONTEXT.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_e0747576,PLATFORM_MAP.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_285637c5,DECISIONS.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_0ad9677c,CLAIM_GUARDRAILS.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,si-agent,src_133adb49,SOUL.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,kb-consultant-agent,src_d569bf03,README.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,kb-consultant-agent,src_63262601,kb-platform-p0-remediation-plan-20260723.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,kb-consultant-agent,src_03f203a1,kb-distillation-retained-artifact-reconciliation-20260723.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,kb-consultant-agent,src_76b809a8,consultant-agent-runtime-adr-20260619.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,kb-consultant-agent,src_e32ec7fc,KB_Platform_PRD.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,kb-consultant-agent,src_5fe25af4,findings.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,kb-consultant-agent,src_da34c39c,task_plan.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,kb-consultant-agent,src_6f404c58,session-thread.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,kb-consultant-agent,src_16241250,context-pack.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,kb-consultant-agent,src_a52b67df,AGENTS.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_5a67cfb5,ADR-006-general-tool-platform-integration.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_823b2ed5,nmem-memory-sop.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_6b71be95,writing-standard-ste.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_53b28a0f,ADR-007-baseline-auth-and-transaction.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_1c14e2cd,【技术方案】DIH整站能力整合方案.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_0277c50f,【运维手册】生产环境基线.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_91510550,【模块设计】DIH工作模块与接口.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_4a3d5552,【能力图谱】DIH-控制台能力地图.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_ea368c32,【能力总账】DIH-平台能力现状与维护手册.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_55c75791,collection-outbound-safety.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,source-agent,src_6c295ca4,【契约冻结】v1-表名-枚举-接口.md,file/indexed,第三方帖C/真源文档B→见w9台账
+library,any2skills,src_f1db4738,Know-project-outcome-20261031.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,any2skills,src_f6ddb3aa,ADR-030-low-utility-governance.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,any2skills,src_6bcf6212,ADR-006-three-quality-gates.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,any2skills,src_318b9b9d,any2skills-book-to-skills-runbook.markdown,file/indexed,第三方帖C/真源文档B→见w9台账
+library,any2skills,src_8e0f3ea9,any2skills-readme.markdown,file/indexed,第三方帖C/真源文档B→见w9台账

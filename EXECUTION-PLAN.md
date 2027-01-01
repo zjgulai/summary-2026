@@ -191,3 +191,24 @@
 - **验收门通过**：INDEX 重建（43 能力卡+19 供给卡）；validate PASS（87 md / 62 卡 ID 唯一 / 零死链零敏感零禁入）。
 - 提交：W8 收口 commit，push origin main。
 - 并行线：备份 P1 98% 尾部在传（速率波动），P2–P7 待串行；③对账收口待全量完成（自动检查任务/断点）。
+
+---
+
+## 九、Wave 9｜Nowledge Mem 记忆/成果/会话补充萃取（2027-01-01 追加）
+
+> 起因：用户要求「将本地电脑的 Nowledge Mem.app 的记忆、成果和会话进行补充萃取」。对象：nmem CLI v0.10.118（local REST）；直读 SQLite 被锁（app 运行中）→全程 CLI 官方只读通道。继承十域框架、宁缺毋滥、证据态从严、代码级下钻、敏感零入库。
+
+- **W9a 盘点**：stats/spaces/rules/agents/ontology/communities/library 只读回读——9553 记忆/523 会话/10739 实体/6664 标签/117 社区（list 返回 top20）/203 规则（12 active＋191 draft）/6 空间全 strict（分布逐项守恒）/7 Agent/62 成果/本体 rev66 open world（12 类型＋5 词表外漂移显示）；公开安全 CSV 82 行（20 社区＋62 成果）；memories/threads 不全量 dump（隐私）。
+- **W9b 系统侧精读＋代码下钻**：SOP v2.0 全文（4D/金字塔/8 枚举/六步/MIME 陷阱/recall 生命线/验收 8 条）＋ADR-0118 全文（SI 四阶段＋本体 v3）；代码锚点 vicky_context.py:450/394/31/419（**零调用点事故：单测全绿≠运行时已接线**）＋双 Agent 门禁测试实物＋蒸馏家族 9 件＋ontology patch；检索 Top1 0.868 live 抽验；验收 8 条＝6 核验/2 未验证诚实表。
+- **W9c 内容侧判定**：社区 top20 主题映射（多为已建卡工作运行记录→仅登记）；净新增 2 簇深读（密文巡检盲区 88 实体/换 key 事故 69 实体）；library 62 处置（第三方 X 帖 C/真源文档 B 已覆盖）。
+- **W9d 萃取**：**S-21**（D06，IMPL-GATE）＋**L-044**（D07，IMPL-PART——-z 修复代码＋e383fdb0 实物但无 cipher 专测）＋**L-045**（D10，IMPL-PART——事故生产终态无代码门禁）＋L-013 补跑战术增补（--limit 头部截断盲区/停闸门+known_clean+全池/在飞归零收工判据）＋L-026 镜像注记。
+- **W9e 收口**：根 README（45 能力卡/20 供给卡/27-12-3-3/D07 6/D10 4）、supply/D07/D10 README、timeline Nowledge 里程碑 4 行、INDEX 重建、validate、commit push。
+- 台账：`ledger/w9-nowledge-inventory.md`＋`ledger/nowledge-inventory.csv`。
+
+### Wave 9 完成记录（2027-01-01）
+
+- **W9a–W9e 全部完成**：CLI 只读盘点闭合（六空间记忆/会话分布逐项守恒）；SOP v2.0＋ADR-0118 全文精读；代码级下钻（recall:450/394＋零调用点事故注释＋双 Agent 门禁测试＋蒸馏家族 9 件＋e383fdb0 提交核验）；检索 Top1 0.868 live 抽验；净新增 2 簇深读萃取。
+- **新增**：S-21（IMPL-GATE）＋L-044/L-045（IMPL-PART）＋L-013 补跑战术/L-026 镜像增补；终分布 **45 能力卡（27/12/3/3）＋20 供给卡**。
+- **验收门通过**：INDEX 重建（45+20）；validate PASS（91 md / 65 卡 ID 唯一 / 零死链零敏感零禁入）。
+- 提交：W9 收口 commit，push origin main。
+- 并行线：备份 P1 字节 98%（源清单刷新至 23917 文件，小文件尾部速率波动 ETA~2h）；「备份完成对账监控」17:07 首触发。

@@ -60,6 +60,15 @@
 | 2026-12-24 | AD-Growth 三平台业务对齐与整合交付 v6.1.0＋数据洞察底表（八态台账/小样本签认闭环；→S-15） | https://momcozy-in.feishu.cn/wiki/OdHjwTGDciZbk1kO2AicGxymnYg |
 | 2026-12-29 | 美国母婴TK核心标签维度表（3 副本）／法国INS标签词表 xlsx／关键词-场景数据抓取（L-006 受控词表业务侧载体） | https://momcozy-in.feishu.cn/base/TzHEbS6GSaxto9sK5D0c7fOXnjf |
 
+## Nowledge Mem 侧里程碑（W9 补充；本机记忆底座）
+
+| 日期 | 事件 | 源 |
+|---|---|---|
+| 2026-10-26 | Nowledge Mem SOP v2.0（4D 治理＋六步落地＋8 条验收；pr-agent）；两份落地方案 v1.0 为设计谱系（→S-21） | pr-agent/docs/sop/SOP_Nowledge_Mem_智能体记忆系统与知识图谱构建规范.md |
+| 2026-10-27 | ADR-0118 SI 四阶段认知记忆深化 ACCEPTED（本体 v3＋5 关系类型；→S-21） | SI-Agent/docs/ADR-0118-nowledge-mem-multi-phase-knowledge-graph-ingestion.md |
+| 2026-11-21 | TikHub 换 key 占位符污染两处真源事故与进程 env 快照恢复；h_discovery 补跑（停闸门＋known_clean＋全池重采；→L-045/L-013 增补） | nmem 社区簇 6a8888f2 |
+| 2026-12-05 | 工作树密文第三次复发＋巡检中文路径盲区根治（ls-files -z，e383fdb0；→L-044）；定时任务全量取消与 AI 日报停更（运维决策登记） | nmem 社区簇 292c7f04 |
+
 ## 2027-01-01：本萃取任务
 
-W0 基座→W1 盘点（17,610 候选/209 技能）→W2 四批 42 能力卡+11 供给卡→W3 Wiki→W4 治理收口与 push→W5 代码级深潜（33 卡逐一锚定 file:line+测试实物，26 确认/7 降级，新增 L-043，终分布 27/10/3/3）→W6 飞书侧补充（123 对象盘点/5 份精读/新增 S-13..S-16 四张 SPEC-ONLY 供给卡）→W7 技能库缺口盘点（541 项/123 镜像去重/18 漂移对/新增 S-17..S-18 两张 IMPL-PART 供给卡）→W8 飞书重点文档续读（Echo PRD＋六层规格→S-19 IMPL-PART 代码锚定；Vicky v1.5→S-20 SPEC-ONLY＋eval_history 09-28 轮逐项复验 PASS；AD-KB 裁决台双口径并列机制补入 S-13；W5 Echo Run 契约漂移解决）。台账见 ledger/。
+W0 基座→W1 盘点（17,610 候选/209 技能）→W2 四批 42 能力卡+11 供给卡→W3 Wiki→W4 治理收口与 push→W5 代码级深潜（33 卡逐一锚定 file:line+测试实物，26 确认/7 降级，新增 L-043，终分布 27/10/3/3）→W6 飞书侧补充（123 对象盘点/5 份精读/新增 S-13..S-16 四张 SPEC-ONLY 供给卡）→W7 技能库缺口盘点（541 项/123 镜像去重/18 漂移对/新增 S-17..S-18 两张 IMPL-PART 供给卡）→W8 飞书重点文档续读（Echo PRD＋六层规格→S-19 IMPL-PART 代码锚定；Vicky v1.5→S-20 SPEC-ONLY＋eval_history 09-28 轮逐项复验 PASS；AD-KB 裁决台双口径并列机制补入 S-13；W5 Echo Run 契约漂移解决）→W9 Nowledge Mem 记忆/成果/会话补充萃取（9553 记忆/523 会话/62 成果盘点；SOP v2.0＋ADR-0118＋双 Agent 代码门禁→S-21 IMPL-GATE；净新增事故原子→L-044 巡检盲区/L-045 凭据恢复＋L-013 补跑战术增补）。台账见 ledger/。

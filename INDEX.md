@@ -1,6 +1,6 @@
 # INDEX｜全站索引
 
-> 原子能力卡 43 张 · 供给卡 19 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
+> 原子能力卡 45 张 · 供给卡 20 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
 
 ## 原子能力卡（domains/）
 
@@ -35,6 +35,7 @@
 | L-009 | 对抗性审计（只否定、只追问，绝不代产） | D07 | IMPL-GATE | [domains/D07/L-009-对抗性审计.md](domains/D07/L-009-对抗性审计.md) |
 | L-010 | 假绿拦截（绿灯 ≠ 结论为真） | D07 | IMPL-PART | [domains/D07/L-010-假绿拦截.md](domains/D07/L-010-假绿拦截.md) |
 | L-038 | 生成产物渲染验证与安全交付 | D07 | IMPL-GATE | [domains/D07/L-038-生成产物渲染验证.md](domains/D07/L-038-生成产物渲染验证.md) |
+| L-044 | 巡检命中盲区与密文工作树处置（octal 转义根治） | D07 | IMPL-PART | [domains/D07/L-044-巡检命中盲区与密文工作树处置.md](domains/D07/L-044-巡检命中盲区与密文工作树处置.md) |
 | L-012 | 技能三道质量门禁与低效用治理 | D08 | IMPL-GATE | [domains/D08/L-012-技能三道质量门禁.md](domains/D08/L-012-技能三道质量门禁.md) |
 | L-027 | 跨项目深度解耦纪律（读写清零与豁免登记） | D08 | IMPL-GATE | [domains/D08/L-027-跨项目解耦纪律.md](domains/D08/L-027-跨项目解耦纪律.md) |
 | L-030 | 不可变产物原子发布与只读对账 | D08 | IMPL-GATE | [domains/D08/L-030-原子发布与只读对账.md](domains/D08/L-030-原子发布与只读对账.md) |
@@ -49,6 +50,7 @@
 | L-034 | 运行时上下文治理（状态栏、压缩与缓存前缀保全） | D10 | IMPL-GATE | [domains/D10/L-034-上下文治理与缓存保全.md](domains/D10/L-034-上下文治理与缓存保全.md) |
 | L-036 | DSH 桌面启动崩溃事故复盘（重复 loader entry） | D10 | IMPL-GATE | [domains/D10/L-036-DSH启动崩溃复盘.md](domains/D10/L-036-DSH启动崩溃复盘.md) |
 | L-037 | 部署前后只读一致性预检（镜像即本地、前后端同代） | D10 | IMPL-GATE | [domains/D10/L-037-部署一致性预检.md](domains/D10/L-037-部署一致性预检.md) |
+| L-045 | 凭据更换事故范式与恢复纪律（占位符污染/进程 env 快照救援） | D10 | IMPL-PART | [domains/D10/L-045-凭据更换事故范式与恢复纪律.md](domains/D10/L-045-凭据更换事故范式与恢复纪律.md) |
 
 ## 技能供给卡（supply/）
 
@@ -73,6 +75,7 @@
 | S-18 | AI组织变革八 Playbook（PB-001..008／FLOW-01..08／Emergency Guard） | D05 | IMPL-PART | [supply/S-18-AI组织变革八Playbook.md](supply/S-18-AI组织变革八Playbook.md) |
 | S-19 | Echo-Agent 双轨 PRD 与六层规格验收契约（K1–K10／数据合同／门禁） | D01/D07/D09 | IMPL-PART | [supply/S-19-Echo双轨PRD与六层规格验收契约.md](supply/S-19-Echo双轨PRD与六层规格验收契约.md) |
 | S-20 | Vicky 能力图谱四级成熟度与人工责任契约（v1.5） | D05/D09 | SPEC-ONLY | [supply/S-20-Vicky四级成熟度与人工责任契约.md](supply/S-20-Vicky四级成熟度与人工责任契约.md) |
+| S-21 | Nowledge Mem 智能体记忆底座：4D 治理与六步落地（双 Agent 代码门禁） | D06 | IMPL-GATE | [supply/S-21-NowledgeMem记忆底座4D治理与六步落地.md](supply/S-21-NowledgeMem记忆底座4D治理与六步落地.md) |
 
 ## 域综述与 Wiki
 
