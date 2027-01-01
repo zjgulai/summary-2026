@@ -43,6 +43,8 @@
 - [L-046 Echo 六层规格合同：数据生产→计算→结论→交付→治理→可靠性（31 条关键合同）](domains/D07/L-046-Echo六层规格合同.md): D07 · IMPL-PART
 - [L-047 机器可读决策账本：ADR 正文门禁＋豁免只减不增＋清场射程三分](domains/D07/L-047-机器可读决策账本与清场射程.md): D07 · IMPL-PART
 - [L-049 技能契约测试模式：输入输出 Schema 门禁＋三拒一不吞错](domains/D07/L-049-技能契约测试模式与三拒一不吞错.md): D07 · IMPL-PART
+- [L-051 验收棘轮地板：failed=0 · 总数守恒 · passed 只升，下调必须留记录](domains/D07/L-051-验收棘轮地板.md): D07 · IMPL-GATE
+- [L-052 唯一判定表：未命中 ≠ 合规、partial 永不 PASS、未知桶强制转人工](domains/D07/L-052-唯一判定表未命中不等于合规.md): D07 · IMPL-GATE
 - [L-012 技能三道质量门禁与低效用治理](domains/D08/L-012-技能三道质量门禁.md): D08 · IMPL-GATE
 - [L-027 跨项目深度解耦纪律（读写清零与豁免登记）](domains/D08/L-027-跨项目解耦纪律.md): D08 · IMPL-GATE
 - [L-030 不可变产物原子发布与只读对账](domains/D08/L-030-原子发布与只读对账.md): D08 · IMPL-GATE
@@ -54,12 +56,14 @@
 - [L-011 数据新鲜度 parity 审计与指针诚实化](domains/D09/L-011-数据新鲜度parity审计.md): D09 · IMPL-GATE
 - [L-018 同标签匹配对照归因（双冻结闸门）](domains/D09/L-018-匹配对照归因.md): D09 · IMPL-PART
 - [L-025 外部动作四态回执（produced ≠ delivered）](domains/D09/L-025-外部动作四态回执.md): D09 · IMPL-GATE
+- [L-053 结论卡可证伪门禁：主张必含数字且无形容词、决策含义必须是动作](domains/D09/L-053-结论卡可证伪门禁.md): D09 · IMPL-GATE
 - [L-034 运行时上下文治理（状态栏、压缩与缓存前缀保全）](domains/D10/L-034-上下文治理与缓存保全.md): D10 · IMPL-GATE
 - [L-036 DSH 桌面启动崩溃事故复盘（重复 loader entry）](domains/D10/L-036-DSH启动崩溃复盘.md): D10 · IMPL-GATE
 - [L-037 部署前后只读一致性预检（镜像即本地、前后端同代）](domains/D10/L-037-部署一致性预检.md): D10 · IMPL-GATE
 - [L-045 凭据更换事故范式与恢复纪律（占位符污染/进程 env 快照救援）](domains/D10/L-045-凭据更换事故范式与恢复纪律.md): D10 · IMPL-PART
 - [L-048 侧边栏挂载竞态黑屏复盘：观测失效即指纹＋插入时裁决＋observer 写不动点](domains/D10/L-048-侧边栏挂载竞态黑屏复盘.md): D10 · IMPL-PART
 - [L-050 产物侧门禁范式：品牌图标结构判据——判据落点必须是被消费的产物](domains/D10/L-050-产物侧门禁范式品牌图标结构判据.md): D10 · IMPL-GATE
+- [L-054 双视图体积对账：用两个独立读取视图拦截 4096 字节填充页](domains/D10/L-054-双视图体积对账拦截填充页.md): D10 · IMPL-GATE
 
 ## 技能供给卡
 - [S-01 FactFrame 产品真态与可靠执行体系（9 技能簇）](supply/S-01-FactFrame体系.md): IMPL-PART
