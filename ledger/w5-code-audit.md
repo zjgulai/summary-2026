@@ -96,6 +96,36 @@
 4. **publish_transaction 双端回执**（本机+服务器）是「回执≠现态」doctrine 的跨端实体，与 L-025 四态回执互补。
 
 ### 进度（W5 深潜完成 33/33）
-- W5a：7 卡（4 确认 / 3 降级）✅ b3c5173；W5b：7 卡（6 确认 / 1 降级）✅ db65e93；W5c：8 卡（7 确认 / 1 降级）✅ 2be498e；W5d：3 卡（2 确认 / 1 降级）✅ f3aa459；W5e：8 卡（7 确认 / 1 降级）✅。
+- W5a：7 卡（4 确认 / 3 降级）✅ b3c5173；W5b：7 卡（6 确认 / 1 降级）✅ db65e93；W5c：8 卡（7 确认 / 1 降级）✅ 2be498e；W5d：3 卡（2 确认 / 1 降级）✅ f3aa459；W5e：8 卡（7 确认 / 1 降级）✅ 12a8e67。
 - **累计：33 卡全部深潜完毕，26 确认 / 7 降级**（降级：L-001/008/010/018/024/026/029）。
-- 待办：W5f 收口（新增代码级卡评估、十域 README 计数、INDEX/llms.txt 重建、终扫、push、交付摘要）。
+
+## W5f — 收口（2027-01-01）
+
+### 证据态终分布（43 卡 = 42 原有 + 1 新增）
+| 证据态 | 数量 | 说明 |
+|---|---|---|
+| IMPL-GATE | 27 | 26 张经代码级深潜确认 + 新增 L-043 |
+| IMPL-PART | 10 | 原有 3（L-002/003/019）+ W5 降级 7（L-001/008/010/018/024/026/029） |
+| SPEC-ONLY | 3 | L-004/022/042 |
+| DESIGN | 3 | L-005/023/041 |
+
+### 新增卡（宁缺毋滥：仅 1 张）
+- **L-043 反射预检三路分流**（D08，IMPL-GATE）：audit_guardrails.py 毫秒级确定性预检 DIRECT_HIT/PASS/NEED_LLM + 双向特征表 + critic 降级，test_audit_harness_suite 6 用例钉住。独立可复用原子能力，既有卡未覆盖。
+- fail-closed 闸门、not_applicable≠no_match、写一次冻结、四态回执、反造假测试族等范式**不另建卡**——已作为代码级证据节嵌入 L-010/017/025/020/030 等既有卡，避免重复计数。
+
+### W5 漂移登记汇总（7 降级 + 关键差异）
+1. L-001：发布阶梯部分无代码强制（W5a）。
+2. L-010：点名校验器仅 SOP 在役，无代码（W5a）。
+3. L-018：15% 留出无代码强制，实装为语言分层 6 支（W5a）。
+4. L-024：sentinel import 纪律 3 处越界（clean_bitable_noise:17 / digest_daily:322 / test_sentinel:45）；测试基线 152/52/9 → 1082/144/19（W5b）。
+5. L-029：裸 SOP（仅 SKILL.md），四段门无门禁实物（W5c）。
+6. L-008：kb-content-review 属 DSH 平台侧，本机无实体；报告实物在案（W5d）。
+7. L-026：M0–M4/提升四门/请求级 ledger 未落码，当前为 chat 级存储+待办台账（W5e）。
+8. 非降级差异：审计规则实为 8 条非 7 条（RULE_COUNT=8 测试锁定）；缺失语义词表强制集在 SI workbench_api/contract.py；L-011 方案 B 重算引擎实已实装（8 模块+12 parity 测试）；Echo Run 契约 run_type/collection_methods 字段无同名命中；L-013 jina 成功判据 >500 字（卡写 >200 字）。
+
+### live 复验 PASS（2027-01-01 实测）
+- L-027：PR↔SI 跨项目读写双向 grep 清零；risk_scorer 落自有表 vicky_social_posts。
+- L-036：cordis.patch.yml 修复持久化（product-factory-workbench 仅注释引用，无重复 entry）；备份文件时间戳逐字一致。
+
+### 提交链
+b3c5173（W5a）→ db65e93（W5b）→ 2be498e（W5c）→ f3aa459（W5d）→ 12a8e67（W5e）→ W5f 收口提交（INDEX/llms.txt 重建 + README 校准 + L-043）。

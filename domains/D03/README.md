@@ -7,7 +7,7 @@
 | 卡 | 能力 | 证据态 |
 |---|---|---|
 | [L-028](L-028-业务拍板闭环.md) | AI 预填→业务确认→自动拉回→决策档案 | IMPL-GATE |
-| [L-029](L-029-P0四段门修复阶梯.md) | Contain→Reproduce→Refactor→Candidate+三硬规则 | IMPL-GATE |
+| [L-029](L-029-P0四段门修复阶梯.md) | Contain→Reproduce→Refactor→Candidate+三硬规则 | IMPL-PART |
 
 ## 对标与缺口
 

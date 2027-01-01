@@ -1,6 +1,6 @@
 # INDEX｜全站索引
 
-> 原子能力卡 42 张 · 供给卡 11 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
+> 原子能力卡 43 张 · 供给卡 11 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
 
 ## 原子能力卡（domains/）
 
@@ -11,7 +11,7 @@
 | L-020 | Reddit VOC 全链路监测与证据先行数据契约 | D02 | IMPL-GATE | [domains/D02/L-020-RedditVOC全链路契约.md](domains/D02/L-020-RedditVOC全链路契约.md) |
 | L-021 | Meltwater 双通道无损数据产品与数量守恒验收 | D02 | IMPL-GATE | [domains/D02/L-021-Meltwater双通道守恒验收.md](domains/D02/L-021-Meltwater双通道守恒验收.md) |
 | L-028 | 业务拍板闭环（AI 预填 → 业务确认 → 自动拉回 → 决策档案） | D03 | IMPL-GATE | [domains/D03/L-028-业务拍板闭环.md](domains/D03/L-028-业务拍板闭环.md) |
-| L-029 | P0 四段门修复阶梯（Contain→Reproduce→Refactor→Candidate） | D03 | IMPL-GATE | [domains/D03/L-029-P0四段门修复阶梯.md](domains/D03/L-029-P0四段门修复阶梯.md) |
+| L-029 | P0 四段门修复阶梯（Contain→Reproduce→Refactor→Candidate） | D03 | IMPL-PART | [domains/D03/L-029-P0四段门修复阶梯.md](domains/D03/L-029-P0四段门修复阶梯.md) |
 | L-014 | 爆品洞察日报框架（七段式与口径对账） | D04 | IMPL-GATE | [domains/D04/L-014-爆品洞察日报框架.md](domains/D04/L-014-爆品洞察日报框架.md) |
 | L-015 | 视频深解析：证据可指认的 claim 结构卡 | D04 | IMPL-GATE | [domains/D04/L-015-视频深解析结构卡.md](domains/D04/L-015-视频深解析结构卡.md) |
 | L-016 | 视频评论洞察：采样覆盖与证据模式分级 | D04 | IMPL-GATE | [domains/D04/L-016-评论洞察采样覆盖.md](domains/D04/L-016-评论洞察采样覆盖.md) |
@@ -27,13 +27,13 @@
 | L-005 | 方法原子萃取法（仓库 → dossier → 原子 → Skill 组合 → 迁移边界） | D06 | DESIGN | [domains/D06/L-005-方法原子萃取法.md](domains/D06/L-005-方法原子萃取法.md) |
 | L-006 | 受控词表归纳与三轮稳定性实验 | D06 | IMPL-GATE | [domains/D06/L-006-受控词表归纳与稳定性实验.md](domains/D06/L-006-受控词表归纳与稳定性实验.md) |
 | L-022 | VOC 平台维度体系与业务价值锚点 | D06 | SPEC-ONLY | [domains/D06/L-022-平台维度与价值锚点.md](domains/D06/L-022-平台维度与价值锚点.md) |
-| L-024 | 舆情边界与口径隔离（sentinel 独立子包） | D06 | IMPL-GATE | [domains/D06/L-024-舆情边界口径隔离.md](domains/D06/L-024-舆情边界口径隔离.md) |
-| L-026 | 记忆三层所有权与五层存储模型（M0–M4） | D06 | IMPL-GATE | [domains/D06/L-026-记忆所有权分层.md](domains/D06/L-026-记忆所有权分层.md) |
+| L-024 | 舆情边界与口径隔离（sentinel 独立子包） | D06 | IMPL-PART | [domains/D06/L-024-舆情边界口径隔离.md](domains/D06/L-024-舆情边界口径隔离.md) |
+| L-026 | 记忆三层所有权与五层存储模型（M0–M4） | D06 | IMPL-PART | [domains/D06/L-026-记忆所有权分层.md](domains/D06/L-026-记忆所有权分层.md) |
 | L-040 | 口径唯一真源与动态注入（decision registry） | D06 | IMPL-GATE | [domains/D06/L-040-口径唯一真源.md](domains/D06/L-040-口径唯一真源.md) |
-| L-001 | 证据分级与来源八字段标注 | D07 | IMPL-GATE | [domains/D07/L-001-证据分级与来源八字段.md](domains/D07/L-001-证据分级与来源八字段.md) |
+| L-001 | 证据分级与来源八字段标注 | D07 | IMPL-PART | [domains/D07/L-001-证据分级与来源八字段.md](domains/D07/L-001-证据分级与来源八字段.md) |
 | L-007 | 预注册留出集验证与未放行处置 | D07 | IMPL-GATE | [domains/D07/L-007-预注册留出集验证.md](domains/D07/L-007-预注册留出集验证.md) |
 | L-009 | 对抗性审计（只否定、只追问，绝不代产） | D07 | IMPL-GATE | [domains/D07/L-009-对抗性审计.md](domains/D07/L-009-对抗性审计.md) |
-| L-010 | 假绿拦截（绿灯 ≠ 结论为真） | D07 | IMPL-GATE | [domains/D07/L-010-假绿拦截.md](domains/D07/L-010-假绿拦截.md) |
+| L-010 | 假绿拦截（绿灯 ≠ 结论为真） | D07 | IMPL-PART | [domains/D07/L-010-假绿拦截.md](domains/D07/L-010-假绿拦截.md) |
 | L-038 | 生成产物渲染验证与安全交付 | D07 | IMPL-GATE | [domains/D07/L-038-生成产物渲染验证.md](domains/D07/L-038-生成产物渲染验证.md) |
 | L-012 | 技能三道质量门禁与低效用治理 | D08 | IMPL-GATE | [domains/D08/L-012-技能三道质量门禁.md](domains/D08/L-012-技能三道质量门禁.md) |
 | L-027 | 跨项目深度解耦纪律（读写清零与豁免登记） | D08 | IMPL-GATE | [domains/D08/L-027-跨项目解耦纪律.md](domains/D08/L-027-跨项目解耦纪律.md) |
@@ -41,9 +41,10 @@
 | L-032 | Agent 边界与三层安全防线 | D08 | IMPL-GATE | [domains/D08/L-032-Agent边界与安全防线.md](domains/D08/L-032-Agent边界与安全防线.md) |
 | L-033 | Agent 工具接口设计（可选、透明、可分页） | D08 | IMPL-GATE | [domains/D08/L-033-Agent工具接口设计.md](domains/D08/L-033-Agent工具接口设计.md) |
 | L-039 | 多群推送双闸门与分级套餐 | D08 | IMPL-GATE | [domains/D08/L-039-多群推送双闸门.md](domains/D08/L-039-多群推送双闸门.md) |
-| L-008 | 裸模型 vs 知识库评测对照范式（单变量对比） | D09 | IMPL-GATE | [domains/D09/L-008-裸模型vs知识库评测范式.md](domains/D09/L-008-裸模型vs知识库评测范式.md) |
+| L-043 | 反射预检三路分流（毫秒级成本分级护栏） | D08 | IMPL-GATE | [domains/D08/L-043-反射预检三路分流.md](domains/D08/L-043-反射预检三路分流.md) |
+| L-008 | 裸模型 vs 知识库评测对照范式（单变量对比） | D09 | IMPL-PART | [domains/D09/L-008-裸模型vs知识库评测范式.md](domains/D09/L-008-裸模型vs知识库评测范式.md) |
 | L-011 | 数据新鲜度 parity 审计与指针诚实化 | D09 | IMPL-GATE | [domains/D09/L-011-数据新鲜度parity审计.md](domains/D09/L-011-数据新鲜度parity审计.md) |
-| L-018 | 同标签匹配对照归因（双冻结闸门） | D09 | IMPL-GATE | [domains/D09/L-018-匹配对照归因.md](domains/D09/L-018-匹配对照归因.md) |
+| L-018 | 同标签匹配对照归因（双冻结闸门） | D09 | IMPL-PART | [domains/D09/L-018-匹配对照归因.md](domains/D09/L-018-匹配对照归因.md) |
 | L-025 | 外部动作四态回执（produced ≠ delivered） | D09 | IMPL-GATE | [domains/D09/L-025-外部动作四态回执.md](domains/D09/L-025-外部动作四态回执.md) |
 | L-034 | 运行时上下文治理（状态栏、压缩与缓存前缀保全） | D10 | IMPL-GATE | [domains/D10/L-034-上下文治理与缓存保全.md](domains/D10/L-034-上下文治理与缓存保全.md) |
 | L-036 | DSH 桌面启动崩溃事故复盘（重复 loader entry） | D10 | IMPL-GATE | [domains/D10/L-036-DSH启动崩溃复盘.md](domains/D10/L-036-DSH启动崩溃复盘.md) |

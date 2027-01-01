@@ -121,4 +121,12 @@
 - W5e any2skills/D10（L-012/030/034/036/037）。
 - W5f 校准汇总：证据态终分布、新增代码级能力卡（如 fail-closed 闸门范式、写一次冻结范式）、十域 README 与 INDEX/llms.txt 重建、validate 终扫、push。
 
+### Wave 5 完成记录（2027-01-01）
+
+- **W5a–W5e 全部完成**：33 张原 IMPL-GATE 卡逐一代码级深潜，**26 确认 / 7 降级**（L-001/008/010/018/024/026/029）；两项 live 复验 PASS（L-027 跨项目读写双向清零、L-036 配置修复持久化）。
+- **W5f 收口**：新增 L-043 反射预检三路分流（D08，IMPL-GATE，audit_guardrails.py + 6 测试）。宁缺毋滥：fail-closed 闸门、not_applicable≠no_match、写一次冻结、四态回执等范式已嵌入既有卡「代码级证据」节，不重复建卡。
+- **证据态终分布（43 卡）**：IMPL-GATE 27 / IMPL-PART 10 / SPEC-ONLY 3 / DESIGN 3。
+- **提交链**：b3c5173（W5a）→ db65e93（W5b）→ 2be498e（W5c）→ f3aa459（W5d）→ 12a8e67（W5e）→ W5f 收口提交。
+- 逐卡锚点、测试实物与漂移登记详见 `ledger/w5-code-audit.md`。
+
 **并行任务**：数据湖 Google Drive 全量备份（约 118 GiB，rclone 自建 OAuth 客户端，nohup 后台，日志 `/Users/lute/rclone-backup/upload.log`，计划见该目录 BACKUP-PLAN.md）。备份与 W5 互不阻塞；密钥类文件（*.pem/*.key/.env）不上云。
