@@ -24,6 +24,26 @@
 5. **fail-closed 设计范式**（audit.py 316-322 + 测试）是「假绿拦截」doctrine 的最强代码实证，已交叉引用至 L-010。
 6. 工程诚实注记在代码中大量存在（sample_vocab.py:99 断言能力边界、build_pool.py:76-77 whisper 冲突 160/699、audit.py 假阳性修复史 27 条/4 空块）——本机代码文化的可复用特征，W5f 综述提炼。
 
+## W5b — SI 洞察流水线 + pr-agent 采集/口径（7 卡，2027-01-01 完成）
+
+| 卡 | 原态 | 校准态 | 实现代码锚点 | 门禁测试实物 |
+|---|---|---|---|---|
+| L-013 采集降级链 | IMPL-GATE | **IMPL-GATE 确认** | pr-agent `tools/pr_intel/core_media/fetchlib.py`：docstring L4-5（site_routing 预路由 + curl→jina→playwright 系统 Chrome 自动降级 + 拦截页判定 + trafilatura；2026-08-17 实测 Parents 402→jina 49007 字/Forbes SSRF→local/The Bump 403→jina）；BLOCK_MARKERS L25（access denied/captcha/cf-challenge）；classify_fetch L49-53「分类与计数必须能被测试钉住」；_fetch_status L64-88（**2026-09-12 审计 A2 修复：旧 curl -sL 不查 returncode**）；_throttle_jina L115-120 限流。`article_fetcher.py` L224-250 jina 成功判据 200+>500 字、L305 2026-12-02 RST 连接层兜底。playwright 层在 weekly_media_pipeline/weekly_verify/media_social_matrix | test_pr_intel_pure：test_routed_falls_back_to_jina / test_fetch_retries_then_succeeds / test_fetch_gives_up_after_retries / test_fetch_detail_preserves_http_failure / test_fetch_fail_and_stale |
+| L-014 爆品日报框架 | IMPL-GATE | **IMPL-GATE 确认** | SI `tools/social/viral_insight_daily.py`：freshness L194-201（快照日期口径，避免「永远落后」噪声）、readiness L223-244（blocking/degraded 分离，P0-C 修订留痕）、process_lock L262、mark_sent/was_sent L247-255（幂等发布）。`viral_insight_report.py`：L14/L69 深读 0-3 支只来自注入 analyses「绝不拿前日样本回填」、L83-85 深读补发/晚到未补发卡型（PRS-8c 08:30/12:00）、L129-134 未就绪原因空则如实「未声明具体原因」 | test_daily_report.py / test_daily_report_loop.py / test_daily_deep_enqueue.py / test_daily_ops_covers/watchlist/wide.py |
+| L-015 视频深解析 claim 卡 | IMPL-GATE | **IMPL-GATE 确认** | SI `tools/social/analysis_v2/contract.py`：EVIDENCE_RE L32（`^(frame\|asr\|ocr\|audio):id(-id)?$` 证据引用文法）、FORBIDDEN_KEYS L36-40（caption/metrics/views/likes/related_videos/trend_id 等平台侧材料 frozenset）、L231 命中即硬失败、L331 is_evidence_ref。`analysis_v3/claim_basis.py` L10 导入同一强制集、forbidden L58-67 递归执法 | test_forbidden_data_is_rejected / test_forbidden_child_never_counts_as_parent_support / test_reads_platform_metadata_without_deep_fields；test_claim_basis.py 12+ 用例 |
+| L-016 评论采样覆盖 | IMPL-GATE | **IMPL-GATE 确认** | SI `tools/social/comment_coverage.py`：双口径 coverage_snapshot（旧）/scope_coverage（ADR-0130 D4 工作台可见集）L6-7；L69 任一必需来源不可用→available=false 并抛错（fail-closed）；L88 eligible/parsed/pending/coverage_pct 分桶三计数。`comment_reader.py` _stratify 分层 + normalize coverage 审计（稳定性实验同源） | test_comment_coverage.py / test_comment_coverage_scope.py / test_comment_coverage_capacity.py / test_comment_reader.py |
+| L-017 趋势联动判定 | IMPL-GATE | **IMPL-GATE 确认** | SI `tools/social/analysis/linkage.py`（S8，ADR-0051，226 行）：两类证据表 L6-14（实测平台集同 BGM=0）；PLATFORM_BASIS 逐字常量 L36；OWN_RULES L39-44（same_bgm 用 music_id 不用 music_name「重名与翻录太多」）；matches L86-89 **缺字段→not_applicable「未检查，不是无匹配」**；dedupe_independent L110-125 同作者去重 dropped 带原因不静默；evaluate L159-164+L184 状态上限 candidate 不判 confirmed；from_artifact L194-197 产物缺失 obtained=False「不得退化成 0 条」；L46-49 导入期对齐契约词表防漂移 | test_linkage：test_missing_field_is_not_applicable_not_no_match / test_unknown_rule_is_rejected_loudly / test_platform_basis_and_limit / test_platform_source_does_not_filter_by_rule / test_same_author_counted_once / test_own_rule_dedupes_and_reports 等 10 用例 |
+| L-024 舆情边界隔离 | IMPL-GATE | **IMPL-PART 降级** | sentinel 独立子包实物 `pr-agent/tools/sentinel/`（__init__ L4-5 声明「禁止 import tools.pr_intel 周报链；共享底座仅 tools/shared/llm/config」）+ 受控桥 `tools/collect/bridge_to_sentinel.py`；独立测试基线 test_sentinel 144 用例。**但 import 纪律有 3 处越界例外**：clean_bitable_noise.py:17（pr_intel.feishu_card.token）、digest_daily.py:322（pr_intel.operation_receipt）、test_sentinel.py:45（pr_intel.daily_inspection）；未见白名单守卫测试。**测试基线漂移**：卡片 152/52/9 → 当前实测 1082/144/19 | test_sentinel.py 144 用例（selfhost 来源占比/基线标注等）；数据/口径隔离成立，绝对 import 禁令断言超出实际 |
+| L-040 口径唯一真源 | IMPL-GATE | **IMPL-GATE 确认** | pr-agent `tools/pr_intel/bot_kb.py`：L4 设计「不建向量库，decision_registry 口径动态提取（不硬编码）」；caliber_summary L700-705（**ADR-0042 修复史：旧正则只取 2.3–2.20 且截断 8000 字符，2.1/2.2/2.21–2.24 全缺失**→现取全部 2.x L658）；group_daily_summary.py L294-299 口径段注入 prompt；ui/health.py L168-169/L442 注入路径健康检查 | test_pr_intel_pure：test_caliber_summary_from_registry / test_caliber_intent_injects_press_release_exclusion / test_caliber_intent_injects_competitor_range / test_prd_does_not_restate_caliber_numbers / test_prd_declares_caliber_priority |
+
+### W5b 漂移与发现登记
+1. **L-024 测试基线数字漂移**：152/52/9（卡片成文时）→ 1082/144/19（当前）；隔离声明与 3 处 cross-import 例外如实登记，降 IMPL-PART。
+2. **fetchlib 审计修复史**（L67-77）：curl 不查 returncode 的旧缺陷被审计 A2 抓出并修复——「假绿拦截」doctrine 在采集链的实证，交叉引用 L-010。
+3. **bot_kb ADR-0042 修复史**：口径注入正则截断导致 6 个小节静默缺失——「口径唯一真源」的反面事故与修复，卡片已登记。
+4. **linkage.py 缺失语义三态**（match/no_match/not_applicable）与 audit.py 缺失语义规则同源——本机「缺失≠零」纪律跨模块一致。
+5. SI 日报「绝不拿前日样本回填」+ comment_coverage fail-closed 与 L-014 卡片「部分失败不报无新增」完全对应。
+
 ### 进度
-- W5a：7/33 IMPL-GATE 卡完成（4 确认 / 3 降级）。
-- 待办：W5b SI 洞察流水线（L-013/014/015/016/017/024/040）、W5c pr-agent（L-025/028/029/031/032/033/035/039）、W5d Echo/meltwater（L-020/021/008）、W5e any2skills/D10（L-012/030/034/036/037）、W5f 校准汇总+新增代码卡+INDEX 重建+终扫。
+- W5a：7 卡（4 确认 / 3 降级）✅ commit b3c5173。
+- W5b：7 卡（6 确认 / 1 降级）✅。累计 14/33。
+- 待办：W5c pr-agent 治理（L-025/028/029/031/032/033/035/039）、W5d Echo/meltwater（L-008/020/021）、W5e any2skills/D10（L-012/030/034/036/037）、W5f 校准汇总+新增代码卡+INDEX 重建+终扫。
