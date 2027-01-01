@@ -1,6 +1,6 @@
 # INDEX｜全站索引
 
-> 原子能力卡 45 张 · 供给卡 20 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
+> 原子能力卡 48 张 · 供给卡 24 张 · 十域综述 10 篇 · Wiki 2 篇。每页一行：ID｜标题｜域｜证据态｜路径。
 
 ## 原子能力卡（domains/）
 
@@ -36,6 +36,8 @@
 | L-010 | 假绿拦截（绿灯 ≠ 结论为真） | D07 | IMPL-PART | [domains/D07/L-010-假绿拦截.md](domains/D07/L-010-假绿拦截.md) |
 | L-038 | 生成产物渲染验证与安全交付 | D07 | IMPL-GATE | [domains/D07/L-038-生成产物渲染验证.md](domains/D07/L-038-生成产物渲染验证.md) |
 | L-044 | 巡检命中盲区与密文工作树处置（octal 转义根治） | D07 | IMPL-PART | [domains/D07/L-044-巡检命中盲区与密文工作树处置.md](domains/D07/L-044-巡检命中盲区与密文工作树处置.md) |
+| L-046 | Echo 六层规格合同：数据生产→计算→结论→交付→治理→可靠性（31 条关键合同） | D07 | IMPL-PART | [domains/D07/L-046-Echo六层规格合同.md](domains/D07/L-046-Echo六层规格合同.md) |
+| L-047 | 机器可读决策账本：ADR 正文门禁＋豁免只减不增＋清场射程三分 | D07 | IMPL-PART | [domains/D07/L-047-机器可读决策账本与清场射程.md](domains/D07/L-047-机器可读决策账本与清场射程.md) |
 | L-012 | 技能三道质量门禁与低效用治理 | D08 | IMPL-GATE | [domains/D08/L-012-技能三道质量门禁.md](domains/D08/L-012-技能三道质量门禁.md) |
 | L-027 | 跨项目深度解耦纪律（读写清零与豁免登记） | D08 | IMPL-GATE | [domains/D08/L-027-跨项目解耦纪律.md](domains/D08/L-027-跨项目解耦纪律.md) |
 | L-030 | 不可变产物原子发布与只读对账 | D08 | IMPL-GATE | [domains/D08/L-030-原子发布与只读对账.md](domains/D08/L-030-原子发布与只读对账.md) |
@@ -51,6 +53,7 @@
 | L-036 | DSH 桌面启动崩溃事故复盘（重复 loader entry） | D10 | IMPL-GATE | [domains/D10/L-036-DSH启动崩溃复盘.md](domains/D10/L-036-DSH启动崩溃复盘.md) |
 | L-037 | 部署前后只读一致性预检（镜像即本地、前后端同代） | D10 | IMPL-GATE | [domains/D10/L-037-部署一致性预检.md](domains/D10/L-037-部署一致性预检.md) |
 | L-045 | 凭据更换事故范式与恢复纪律（占位符污染/进程 env 快照救援） | D10 | IMPL-PART | [domains/D10/L-045-凭据更换事故范式与恢复纪律.md](domains/D10/L-045-凭据更换事故范式与恢复纪律.md) |
+| L-048 | 侧边栏挂载竞态黑屏复盘：观测失效即指纹＋插入时裁决＋observer 写不动点 | D10 | IMPL-PART | [domains/D10/L-048-侧边栏挂载竞态黑屏复盘.md](domains/D10/L-048-侧边栏挂载竞态黑屏复盘.md) |
 
 ## 技能供给卡（supply/）
 
@@ -76,6 +79,10 @@
 | S-19 | Echo-Agent 双轨 PRD 与六层规格验收契约（K1–K10／数据合同／门禁） | D01/D07/D09 | IMPL-PART | [supply/S-19-Echo双轨PRD与六层规格验收契约.md](supply/S-19-Echo双轨PRD与六层规格验收契约.md) |
 | S-20 | Vicky 能力图谱四级成熟度与人工责任契约（v1.5） | D05/D09 | SPEC-ONLY | [supply/S-20-Vicky四级成熟度与人工责任契约.md](supply/S-20-Vicky四级成熟度与人工责任契约.md) |
 | S-21 | Nowledge Mem 智能体记忆底座：4D 治理与六步落地（双 Agent 代码门禁） | D06 | IMPL-GATE | [supply/S-21-NowledgeMem记忆底座4D治理与六步落地.md](supply/S-21-NowledgeMem记忆底座4D治理与六步落地.md) |
+| S-22 | 思维模型工具箱：2288 模型库＋五态路由熔断＋三透镜对抗竞技场 | D06/D04 | IMPL-PART | [supply/S-22-思维模型工具箱路由熔断与对抗.md](supply/S-22-思维模型工具箱路由熔断与对抗.md) |
+| S-23 | Sage×DSH 接入架构决策簇：单一所有权、版本准入与只读基线冻结 | D10/D08 | SPEC-ONLY | [supply/S-23-SageDSH接入决策单一所有权与基线冻结.md](supply/S-23-SageDSH接入决策单一所有权与基线冻结.md) |
+| S-24 | 会话经验蒸馏方法论：证据门＋双模型复现门＋手册六道验证门禁 | D06/D07 | IMPL-PART | [supply/S-24-经验蒸馏双门与手册验证门禁.md](supply/S-24-经验蒸馏双门与手册验证门禁.md) |
+| S-25 | DTC 大营销 AI 数字化体系：19 仓萃取×五模块 MECE×共用底座落地法 | D01/D04 | SPEC-ONLY | [supply/S-25-DTC大营销体系萃取与落地编排.md](supply/S-25-DTC大营销体系萃取与落地编排.md) |
 
 ## 域综述与 Wiki
 

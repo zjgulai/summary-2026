@@ -44,6 +44,10 @@
 | S-19 | Echo双轨PRD与六层规格验收契约（K1–K10/数据合同/门禁） | 飞书PRD＋分层规格（2026-11-27）＋Echo代码锚点（W8） |
 | S-20 | Vicky四级成熟度与人工责任契约（v1.5） | 飞书图谱四节＋eval_history数据复验（W8） |
 | S-21 | Nowledge Mem记忆底座4D治理与六步落地 | SOP v2.0＋ADR-0118＋运行实例回读＋双Agent代码门禁（W9） |
+| S-22 | 思维模型工具箱：2288 模型＋五态路由熔断＋三透镜对抗 | 本机 ~/.claude/skills ch/mind-router/arena/chain（W12） |
+| S-23 | Sage×DSH 接入决策：单一所有权/版本准入/只读基线冻结 | 本机 Nowledge 记忆＋Desktop/文档三份架构 HTML（W12） |
+| S-24 | 经验蒸馏双门＋手册六道验证门禁（实跑 PASS） | 本机 Project/experience-handbook（W12） |
+| S-25 | DTC 大营销体系：19 仓萃取×五模块 MECE×共用底座 | 本机 Project/DTC-Agent（W12） |
 
 ## 飞书业务侧供给（W6 追加）
 

@@ -54,3 +54,13 @@ standup 0.12（极易漏项）／pitch 0.19（需大量人工改写）／workben
 
 - pr-agent 推送 spec 双闸门（ADR-0039）↔ 五类人工确认②；**L-039**（单变量评测）↔ A4 评测口径与 eval_history 数据链；**L-001**（证据分级）↔ 四级成熟度；**S-18** PB-008（独立复核/能力版本化）↔ 成熟度判定不得自评；W5 诚实降级 ↔ workbench 0.00 基线漂移标注范本。
 - 复用边界：四级门槛＋五类人工确认可直接作 Agent 能力治理 SOP；成熟度升降必须挂真实评测证据，接入生产前过 L-012 三道门禁。
+## W12 补读增补（2027-01-01，MacBook Pro 626，飞书跨机续读）
+
+W8 未读节本轮补齐（一页看懂/A1/A2/A5）：
+
+- **A1 能力 ID×Skill 映射**：7 个能力 ID——agent-priority（partial）、agent-external-change / agent-risk-escalation / agent-content-claims / agent-followup-collaboration / agent-results-learning（均 usable_with_review）、agent-media-pitch（partial）；各映射到 Vicky 群内助手/项目总控/数据采集/媒体编辑/竞品风险/舆情监控/人格与守门人/推送分发/数据治理/周报运营等 Skill。
+- **A2 页面与写能力映射**：工作台 15 页 TP1–TP15 全 live（TP6/TP7/TP11 partial，余 usable_with_review）；**TP11 首版只读，产品媒体过滤与写动作残留**；report-editor degraded（已实现未上线，unavailable）；5 个 write_capability：standup-decision/T-pitch-draft-write（partial）、T-followup-archive/T-result-evaluate/T-result-sediment（usable_with_review）。
+- **一页看懂状态改真**：工作台 2026-10-09 已上线生产（15 业务页+首页共 16 路由）；多群定时推送 2026-11-13 Phase 0/1 已接线（每日媒体早报双卡/每周洞察/舆情 VOC 摘要；P0 打标自动进群，同 event_key 24h 去重，私发 PR 负责人副本；外部/测试群走安全套餐）；周决策卡/竞品记者动态/月度复盘等 builder 仍灰度。**推送不是问答，不能靠群内一句话临时触发**。
+- **A5 发布记录 v1.0→v1.5**：v1.2（10-09）工作台状态改真＋澄清 workbench=0.00 是问答得分非页面可用性（核实 rg "<Route" web/src/App.tsx 15 条、生产 curl /api/content/drafts→404）；v1.3（10-11）TP11 草稿接口 A 路线随生产 5a00d1f 上线，维持 partial 不升 stable；v1.4/v1.5（11-13）本地更新未重跑 199 问验收、#76 全量未绿、不升 stable。
+- **飞书同步两条操作要领（可复用）**：①bot 身份对该文档无权限（3380004），必须 `--as user`；②`docs +update --command overwrite` 会把文档标题重置，覆盖后须补 `drive +update-title`。v1.2 当日两次同步 revision 8→15→23，回读 113 标题无截断、无 comments sidecar（无损覆盖）。
+- 证据态维持 **SPEC-ONLY**：A1/A2 为手册文档级映射，本机无代码门禁；生产 curl/rg 核实记录转引自手册 A5（Mac-mini-bound）。
