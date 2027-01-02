@@ -317,3 +317,16 @@
 - 提交链：d8c31d8（W16）→ e7f37f8（W17）→ a578c25（W18）→ 88b4af8（W19）→ 01ddad8（W20）→ W21 收口提交。
 - 新增 9 张域卡（L-051..L-059）与 1 张供给卡（S-26）；Nowledge 本机实例、媒体与数据资产、技能目录均已盘点并蒸馏；飞书未读节清零。
 - 本机停用前无未推送产物；本机未重启备份、未创建重复监控。
+
+---
+
+## 十二、Wave 22–25｜Pray.Chow 的 MacBook Pro 第四机续作（2027-01-03 追加）
+
+执行机：Pray.Chow 的 MacBook Pro（`$HOME=/Users/pray`），与 MacBook Pro 626（`$HOME=/Users/lute`）为不同机器。与 Mac mini 的数据湖备份并行：备份线与「备份完成对账监控」仍绑定 Mac mini，本机不重启备份、不建监控。基线 `ea4c6fb`（W21）。
+
+### Wave 22｜本机全量盘点
+
+- 环境适配：克隆至 `~/summary-2026`，validate PASS；资产「有/无」清单见台账 §0（rclone 无、Nowledge 有、lark-cli 有、gh 已登录）。
+- 盘点：主目录为扁平结构（`project/` 小写 55 个子项目、三个自建库、笔记导出、工具会话目录），脚本改为「扫描全部非隐藏一级目录＋主目录散文件；隐藏/归档目录只计数」，并按子目录设体量桶（技能语料 185k、运行输出 43k、第三方克隆 28k、archive 3.6k、dot 171k）。
+- 产出：`ledger/w22-macbookpray-inventory.csv` 65,783 行（镜像 10,728；净新增 55,055：A 33,737／B 20,694／C 624）、`w22-macbookpray-bulk.csv`、技能 731 项（镜像 42／漂移 87／净新增 602）、Nowledge 元数据（记忆列表 815、线程 1,286、消息 236,214）。脚本 `build_w22_inventory.py`／`grade_w22_inventory.py`／`build_w22_skills_inventory.py`／`build_w22_nowledge_inventory.py`。
+- 台账：`ledger/w22-macbookpray-inventory.md`。
