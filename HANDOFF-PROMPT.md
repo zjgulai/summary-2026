@@ -73,3 +73,7 @@
 ## 10. 第三机续作记录（2027-01-01 追加）
 
 MacBook Air (7) 完成 W16–W21：全量盘点（文档/媒体/技能/Nowledge 本机实例）→ 精读建卡 L-051..L-059 → Nowledge 内容级蒸馏 → 飞书未读节清零（S-19/S-20 增补、新建 S-26）。仓库终态 59 域卡＋25 供给卡；validate PASS。该机随后停用，克隆位于其本机 `~/summary-2026`，远端 main 为唯一权威。后续机器续作以 §2 基线＋本节为准，仍只取净新增。
+
+## 11. 第四机续作记录（2027-01-03 追加）
+
+Pray.Chow 的 MacBook Pro（`$HOME=/Users/pray`）完成 W22–W25：全量盘点（`ledger/w22-*`，65,783 候选／净新增 55,055；技能 731 项；Nowledge 本机实例）→ 缺口分析（14 簇）→ 精读建卡 L-060..L-065、L-067、S-27..S-29（W24）→ 治理收口（W25：soul_ref 校正 7 卡、同名技能漂移比对 5 项、B 级升级 L-068/L-069/S-30、Nowledge 差额复查）。远端 main 为唯一权威；本机克隆在 `~/summary-2026`。该机遗留：Mac mini 上 10 个 SKILL.md 二进制化（原因未查明，未动）；Nowledge ≥652 条差额未解释；xpert 全量门禁、medical_audit agent_runtime 与 PostgreSQL 路径未实跑。下一步候选：第五机或对第四机未扫读子项目（hot_article 136 个项目测试、stock_markting_ana）做精读。

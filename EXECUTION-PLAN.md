@@ -348,3 +348,11 @@
 - 不建卡：C5/C7/C9 为既有卡增补或复核；C10/C11/C14 与 B 级子项目只登记；技能漂移比对留 W25。
 - 漂移：kb-nativo 回归集无执行记录；ai_nlp_voc 全量不绿；Skills-Factory 契约数以 6 为准且评测未跑；Nowledge 815 vs 2,058 差额仍未解释（fs 视图仅覆盖 2026-10/11 且截断于 201）。
 - 台账：`ledger/w24-macbookpray-deepread.md`。
+
+### Wave 25｜治理收口：soul_ref 校对、技能漂移比对、B 级升级与 Nowledge 复查
+
+- soul_ref 校对：66 张域卡对照本机 Sage-Native-soul 克隆的 108 项能力目录，子模块编码 18/18 存在；误标 1（L-049 D07-02→D08-10）；6 卡由域级升级为子模块同构对标（L-060/061/062/063/064/067）。
+- 同名技能漂移比对 5 项（skill-creator 同源不同版本、find-skills 小改、company-research 不同谱系同名、code-review 与 tdd 在 Mac mini 副本为二进制）；附带发现 Mac mini 上 10 个 SKILL.md 二进制化，原因未查明，未改动。
+- B 级升级建卡 3 张：L-068 审计案件正式报告门禁（IMPL-GATE，3/3）、L-069 知识库索引版本激活与回滚（IMPL-GATE，2/2）、S-30 评测答案包质量门禁（IMPL-GATE，真实包实跑 27 FAIL）；medical_audit 可收集测试合计 86 通过 2 跳过。
+- Nowledge 差额：列表接口仅覆盖 2026-10-28～11-17 共 815 条，fs by-date ≥1,406；≥652 条仍无法用只读接口枚举，登记为未解释。
+- 仓库终态：68 域卡＋29 供给卡；validate PASS。台账：`ledger/w25-macbookpray-governance.md`。
