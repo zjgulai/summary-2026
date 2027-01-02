@@ -328,5 +328,15 @@
 
 - 环境适配：克隆至 `~/summary-2026`，validate PASS；资产「有/无」清单见台账 §0（rclone 无、Nowledge 有、lark-cli 有、gh 已登录）。
 - 盘点：主目录为扁平结构（`project/` 小写 55 个子项目、三个自建库、笔记导出、工具会话目录），脚本改为「扫描全部非隐藏一级目录＋主目录散文件；隐藏/归档目录只计数」，并按子目录设体量桶（技能语料 185k、运行输出 43k、第三方克隆 28k、archive 3.6k、dot 171k）。
-- 产出：`ledger/w22-macbookpray-inventory.csv` 65,783 行（镜像 10,728；净新增 55,055：A 33,737／B 20,694／C 624）、`w22-macbookpray-bulk.csv`、技能 731 项（镜像 42／漂移 87／净新增 602）、Nowledge 元数据（记忆列表 815、线程 1,286、消息 236,214）。脚本 `build_w22_inventory.py`／`grade_w22_inventory.py`／`build_w22_skills_inventory.py`／`build_w22_nowledge_inventory.py`。
+- 产出：`ledger/w22-macbookpray-inventory.csv` 74,274 行（镜像 10,697；净新增 63,577：A 39,765／B 23,412／C 400；W23 补入 .ts/.tsx/.js 后重扫）、`w22-macbookpray-bulk.csv`、技能 731 项（镜像 42／漂移 87／净新增 602）、Nowledge 元数据（记忆列表 815、线程 1,286、消息 236,214）。脚本 `build_w22_inventory.py`／`grade_w22_inventory.py`／`build_w22_skills_inventory.py`／`build_w22_nowledge_inventory.py`。
 - 台账：`ledger/w22-macbookpray-inventory.md`。
+
+### Wave 23｜缺口分析
+
+- 主题簇：14 个净新增簇（C1 十域数据资产标准目录、C2 ontokit 轻量级本体微内核＋8 测试、C3 kb-nativo 知识资产平台、C4 AD-Agent 口径治理、C5 守衡判定台产品仓、C6 ST-Workbench 双台架构、C7 Sage 2.0 store 重构与 Sage ADR、C8 AI 视频流水线、C9 Reddit VOC 审计与脚本、C10 技能规格库、C11 Career_map、C12 PARA 知识库与技能工厂、C13 VOC NLP 工程、C14 灵魂仓本地克隆）；候选新卡 L-060..L-067、供给卡 S-27..S-29，既有卡增补 S-13/S-23/L-052 回填。
+- Mac-mini-bound 可解性：L-046/L-020 脚本与测试在本机找到（W24 复核行号）；L-048 仅仓库快照；verify_daily_run.py／anb-reusable／DR-T7 仍未找到。
+- 技能 602 项净新增：约 527 项第三方导出/市场包与 40 项中文第三方包 C 级；约 12 项本机自撰（Sage 发布/登录排障、仓库增量巡检、日报、VOC NLP）进 W24。
+- Nowledge：列表 815 vs active 2,058 差额未解释（登记）；净新增簇为 Sage.app 发布/巡检/ADR-04xx、Sanbao 状态矩阵、ABI-Shopify。
+- 飞书 owner 维度 123 对象、111 在台账、12 为 W6 敏感排除项，**净新增 0**。
+- 台账：`ledger/w23-macbookpray-gap-analysis.md`。
+

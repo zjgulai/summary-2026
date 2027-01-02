@@ -22,18 +22,18 @@
 
 ## 1. 文档类成果（`w22-macbookpray-inventory.csv`）
 
-- 候选总数 **65,783**（mtime 在 2026 年或文件名含 2026 锚点；文档/代码/表格/矢量扩展名白名单），约 14.4 GB。
-- 镜像 **10,728**（Mac mini 台账同名同体积 8,671；Pro 626 字节级 372；Air 字节级 1,985）；**净新增 55,055**：**A 33,737 / B 20,694 / C 624**。
-- 扩展名：.md 27,202、.json 17,117、.py 12,375、.txt 2,316、.csv 1,761、.html 1,182、.pdf 961。
+- 候选总数 **74,274**（mtime 在 2026 年或文件名含 2026 锚点；文档/代码/表格/矢量扩展名白名单，W23 补入 .ts/.tsx/.js/.mjs），约 14.6 GB。
+- 镜像 **10,697**（Mac mini 台账同名同体积 8,667；Pro 626 字节级 343；Air 字节级 1,985）；**净新增 63,577**：**A 39,765 / B 23,412 / C 400**。
+- 扩展名：.md 27,157、.json 17,115、.py 12,375、.ts 3,466、.tsx 3,022、.txt 2,310、.mjs 1,824、.csv 1,573、.html 1,182、.pdf 961。
 
 | 子项目（净新增 ≥ 900） | 净新增 | 分级 | 说明 |
 |---|---:|---|---|
-| project/Sage_hub | 20,944 | A | Sage/Sage-2.0/Sanbao/ST-Workbench/Guard_Workbench/VOA/VOC_Workbench/sage_data_asset（D02–D10 目录）/sage_workflow/skill 管理/AI组织变革；docs 8.6k、py 5.5k |
+| project/Sage_hub | 26,146 | A | Sage/Sage-2.0/Sanbao/ST-Workbench/Guard_Workbench/VOA/VOC_Workbench/sage_data_asset（D02–D10 目录）/sage_workflow/skill 管理/AI组织变革；docs 8.6k、py 5.5k |
 | ai-now | 4,108 | B | 记忆归档与配置（技能语料 5.4k 已入桶） |
-| project/Reddit_VOC | 3,990 | A | docs/analysis 3.2k：VOC 分析方法与结论 |
-| KB-For-Agent | 3,370 | A | PARA 知识库 md 3.6k（工具与技能/AI方法论/读书笔记/跨境电商/投资理财/Skills-Factory） |
-| project/ai_nlp_voc | 2,989 | A | 标签字典 244、tests 244、research 数据资产 |
-| project/hermes_evo | 2,444 | A | AI 视频流水线与 dsh-storyboard MVP（src/tests/docs） |
+| project/Reddit_VOC | 4,204 | A | docs/analysis 3.2k：VOC 分析方法与结论 |
+| KB-For-Agent | 3,392 | A | PARA 知识库 md 3.6k（工具与技能/AI方法论/读书笔记/跨境电商/投资理财/Skills-Factory） |
+| project/ai_nlp_voc | 2,999 | A | 标签字典 244、tests 244、research 数据资产 |
+| project/hermes_evo | 3,024 | A | AI 视频流水线与 dsh-storyboard MVP（src/tests/docs） |
 | project/xpert | 1,385 | B | docs/tasks 1.2k |
 | project/ecom_ana_overview | 1,171 | B | 知识库 data_ability |
 | project/lute_skills_starlink | 1,148 | B | 镜像 53%，净新增技能 |
@@ -48,14 +48,14 @@
 
 | 桶 | 文件数 | 体积 MB | 说明 |
 |---|---:|---:|---|
-| bulk:skill-corpus | 184,972 | 5,579 | 生成式/第三方技能正文：skill-lifecycle 74k、Career 技能库 27k、xpert answers 10.6k、xpert-skills 两个副本、p2s vault/archive、Qoder 技能导出 20.3k、ai-now skill_*、KB 资源/归档、思维模型 docs/models 2.7k（W12 已计 2288 模型） |
-| bulk:run-dump | 42,859 | 582 | 评测运行输出（crowdtest_eval 四组）、Reddit_VOC 导出、AI_vedio 输出、meltwater 输出、worktree/部署副本、仓库快照 |
-| bulk:third-party | 28,165 | 325 | Github/repos 克隆、Sage/vendor、Flowise 四个克隆 |
-| bulk:archive | 3,582 | 1,947 | 各项目 `archive/` 段（旧版本） |
-| dot（隐藏目录） | 171,377 | 2,826 | 工具状态与会话：.rustup 45.7k、.slock 33.8k、.gemini 13.9k、.aas-core 9.7k、.workbuddy 8.4k、.config 7.5k、.codex 5.9k 等 |
+| bulk:skill-corpus | 186,455 | 5,644 | 生成式/第三方技能正文：skill-lifecycle 74k、Career 技能库 27k、xpert answers 10.6k、xpert-skills 两个副本、p2s vault/archive、Qoder 技能导出 20.3k、ai-now skill_*、KB 资源/归档、思维模型 docs/models 2.7k（W12 已计 2288 模型） |
+| bulk:run-dump | 55,339 | 713 | 评测运行输出（crowdtest_eval 四组）、Reddit_VOC 导出、AI_vedio 输出、meltwater 输出、worktree/部署副本、仓库快照 |
+| bulk:third-party | 47,523 | 493 | Github/repos 克隆、Sage/vendor、Flowise 四个克隆 |
+| bulk:archive | 3,776 | 1,952 | 各项目 `archive/` 段（旧版本） |
+| dot（隐藏目录） | 192,588 | 3,466 | 工具状态与会话：.rustup 45.7k、.slock 33.8k、.gemini 13.9k、.aas-core 9.7k、.workbuddy 8.4k、.config 7.5k、.codex 5.9k 等 |
 | bulk（archive/Backups/BOS-backups） | 284 | 80 | 归档与备份目录 |
 
-排除说明：`产品库/profile`（个人材料）、`Documents/文稿 - *`（iCloud 同步）、`letter-to-pray-2026`、述职类目录整目录不登记；密钥/凭据文件按扩展名与关键字双重排除。本机主目录存在凭据类文件（如 AI 视频密钥目录），均未读取、未登记。
+源目录在扫描期间有变动：`~/Downloads` 条目由 282（W22 首扫）变为 59（W23 重扫，01:07 有整理动作），明细以末次扫描为准。排除说明：`产品库/profile`（个人材料）、`Documents/文稿 - *`（iCloud 同步）、`letter-to-pray-2026`、述职类目录整目录不登记；密钥/凭据文件按扩展名与关键字双重排除。本机主目录存在凭据类文件（如 AI 视频密钥目录），均未读取、未登记。
 
 ## 2. 技能目录去重（`w22-macbookpray-skills-inventory.csv`，731 行）
 

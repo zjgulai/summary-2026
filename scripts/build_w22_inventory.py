@@ -34,7 +34,8 @@ SENSITIVE_FILE_KW = ("学历", "身份证", "简历", "转正", "报销", "工�
                      "密钥", "secret", "credential", "token", ".pem", ".key", "key.txt", "password", "passwd")
 PRIVACY_PARTS = {"Notes-Export", "Notes-PARA-Organized", "备忘录"}
 EXTS = {".md", ".html", ".pptx", ".xlsx", ".csv", ".pdf", ".docx", ".txt", ".py", ".sh", ".json",
-        ".svg", ".yaml", ".yml", ".toml", ".rtf", ".applescript"}
+        ".svg", ".yaml", ".yml", ".toml", ".rtf", ".applescript",
+        ".ts", ".tsx", ".js", ".jsx", ".mjs"}
 DATE_RE = re.compile(r"2026")
 
 
